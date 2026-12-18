@@ -1,8 +1,42 @@
 {
-  "generatedAt": "2026-12-18T00:17:40.660Z",
+  "generatedAt": "2026-12-18T09:15:45.232Z",
   "sourceCount": 9,
   "itemCount": 80,
   "topItems": [
+    {
+      "title": "xuliang2024/lowb ★390",
+      "url": "https://github.com/xuliang2024/lowb",
+      "source": "GitHub Trending Search",
+      "summary": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription & API relay price comparison tracker.",
+      "publishedAt": "2026-12-16T14:46:24Z",
+      "rawSignal": 30.737414059166934,
+      "id": "3db99e356c52",
+      "score": 88,
+      "scoreBreakdown": {
+        "signal": 25,
+        "relevance": 25,
+        "contentFit": 14,
+        "business": 15,
+        "recency": 9
+      },
+      "tags": [
+        "ai",
+        "agent",
+        "gpt",
+        "claude",
+        "gemini",
+        "api",
+        "subscription"
+      ],
+      "angles": [
+        "AI 工具/工作流拆解",
+        "海外 SaaS 产品机会",
+        "小红书卡片：痛点-工具-结果"
+      ],
+      "recommendation": "公众号深度文 + SaaS 机会评估",
+      "selectionReason": "入选原因：来源 GitHub Trending Search 的信号强度 25/25；AI/工具关键词：ai、agent、gpt；SaaS/商业关键词：api、subscription；热点场景：agent。",
+      "nextAction": "建议：先做 30 分钟资料核验，拆成“痛点 → 现有方案 → 商业化机会 → 可复制工作流”，再决定是否写公众号深度文。"
+    },
     {
       "title": "Which email providers indie startups use, from the DNS records of 11,000 domains",
       "url": "https://dev.to/startupcafe/which-email-providers-indie-startups-use-from-the-dns-records-of-11000-domains-3nj4",
@@ -11,7 +45,7 @@
       "publishedAt": "2026-12-15T14:42:19Z",
       "rawSignal": 14.2,
       "id": "ac353f9040a0",
-      "score": 78,
+      "score": 77,
       "scoreBreakdown": {
         "signal": 17,
         "relevance": 16,
@@ -46,6 +80,38 @@
           "email"
         ]
       }
+    },
+    {
+      "title": "huizhi-ai/AI-IAM ★514",
+      "url": "https://github.com/huizhi-ai/AI-IAM",
+      "source": "GitHub Trending Search",
+      "summary": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
+      "publishedAt": "2026-12-16T08:59:17Z",
+      "rawSignal": 31.69445783232953,
+      "id": "571c10a57c86",
+      "score": 75,
+      "scoreBreakdown": {
+        "signal": 25,
+        "relevance": 16,
+        "contentFit": 14,
+        "business": 11,
+        "recency": 9
+      },
+      "tags": [
+        "ai",
+        "agent",
+        "api",
+        "mcp"
+      ],
+      "angles": [
+        "AI 工具/工作流拆解",
+        "海外 SaaS 产品机会",
+        "MCP 生态应用清单",
+        "小红书卡片：痛点-工具-结果"
+      ],
+      "recommendation": "公众号深度文 + SaaS 机会评估",
+      "selectionReason": "入选原因：来源 GitHub Trending Search 的信号强度 25/25；AI/工具关键词：ai、agent；SaaS/商业关键词：api；热点场景：agent、mcp。",
+      "nextAction": "建议：先做 30 分钟资料核验，拆成“痛点 → 现有方案 → 商业化机会 → 可复制工作流”，再决定是否写公众号深度文。"
     },
     {
       "title": "xuliang2024/wechat-notify-agent ★461",
@@ -91,44 +157,12 @@
       }
     },
     {
-      "title": "huizhi-ai/AI-IAM ★450",
-      "url": "https://github.com/huizhi-ai/AI-IAM",
-      "source": "GitHub Trending Search",
-      "summary": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
-      "publishedAt": "2026-12-16T08:59:17Z",
-      "rawSignal": 31.233412335023683,
-      "id": "571c10a57c86",
-      "score": 75,
-      "scoreBreakdown": {
-        "signal": 25,
-        "relevance": 16,
-        "contentFit": 14,
-        "business": 11,
-        "recency": 9
-      },
-      "tags": [
-        "ai",
-        "agent",
-        "api",
-        "mcp"
-      ],
-      "angles": [
-        "AI 工具/工作流拆解",
-        "海外 SaaS 产品机会",
-        "MCP 生态应用清单",
-        "小红书卡片：痛点-工具-结果"
-      ],
-      "recommendation": "公众号深度文 + SaaS 机会评估",
-      "selectionReason": "入选原因：来源 GitHub Trending Search 的信号强度 25/25；AI/工具关键词：ai、agent；SaaS/商业关键词：api；热点场景：agent、mcp。",
-      "nextAction": "建议：先做 30 分钟资料核验，拆成“痛点 → 现有方案 → 商业化机会 → 可复制工作流”，再决定是否写公众号深度文。"
-    },
-    {
       "title": "Gemini Decision 2 vs Gemini Decision 1: Same Price, Sharper Answers",
       "url": "https://dev.to/gde/gemini-decision-2-vs-gemini-decision-1-same-price-sharper-answers-124j",
       "source": "Dev.to",
       "summary": "Gemini Decision 2 replaces Decision 1 on the Gemini Decisions API at the same price. Six benchmark runs per model on 48 labelled support tickets, a 1 to 100 question latency test, new confidence cutoffs, and an ADK agent switched over and tested in the terminal and the web UI.",
       "publishedAt": "2026-12-16T22:04:09Z",
-      "rawSignal": 17.8,
+      "rawSignal": 18,
       "id": "2e6b263e1034",
       "score": 74,
       "scoreBreakdown": {
@@ -154,20 +188,92 @@
       "nextAction": "建议：先做 30 分钟资料核验，拆成“痛点 → 现有方案 → 商业化机会 → 可复制工作流”，再决定是否写公众号深度文。"
     },
     {
-      "title": "Jonnyhlkw/muse-xkit ★486",
+      "title": "rustyardorg/rustyard ★245",
+      "url": "https://github.com/rustyardorg/rustyard",
+      "source": "GitHub Trending Search",
+      "summary": "Free, open-source app store and package manager for Rust apps. Find Rust alternatives to programs you use (VS Code → Zed, grep → ripgrep) and install them on Windows, macOS and Linux. Includes an MCP server for AI agents, a REST API and an open registry.",
+      "publishedAt": "2026-12-14T13:17:13Z",
+      "rawSignal": 29.127480856827034,
+      "id": "27dcee7b0d13",
+      "score": 73,
+      "scoreBreakdown": {
+        "signal": 25,
+        "relevance": 16,
+        "contentFit": 14,
+        "business": 11,
+        "recency": 7
+      },
+      "tags": [
+        "ai",
+        "agent",
+        "api",
+        "mcp"
+      ],
+      "angles": [
+        "AI 工具/工作流拆解",
+        "海外 SaaS 产品机会",
+        "MCP 生态应用清单",
+        "小红书卡片：痛点-工具-结果"
+      ],
+      "recommendation": "公众号深度文 + SaaS 机会评估",
+      "selectionReason": "入选原因：来源 GitHub Trending Search 的信号强度 25/25；AI/工具关键词：ai、agent；SaaS/商业关键词：api；热点场景：agent、mcp。",
+      "nextAction": "建议：先做 30 分钟资料核验，拆成“痛点 → 现有方案 → 商业化机会 → 可复制工作流”，再决定是否写公众号深度文。"
+    },
+    {
+      "title": "吐槽一下我的工作流：我强迫我的前沿模型和本地模型一起工作",
+      "url": "https://news.ycombinator.com/item?id=50947925",
+      "source": "Buzzing HN Ask",
+      "summary": "Roast my workflow: I force my frontier models to work with local models (news.ycombinator.com) 15:06 ↑ 1 HN Points",
+      "publishedAt": "2026-12-18T07:11:51.071Z",
+      "rawSignal": 16,
+      "id": "9397aa560122",
+      "score": 72,
+      "scoreBreakdown": {
+        "signal": 19,
+        "relevance": 10,
+        "contentFit": 18,
+        "business": 15,
+        "recency": 10
+      },
+      "tags": [
+        "workflow",
+        "用户吐槽",
+        "开发机会"
+      ],
+      "angles": [
+        "用户吐槽 → 开发机会",
+        "AI 工具/工作流拆解",
+        "小红书卡片：痛点-工具-结果"
+      ],
+      "recommendation": "用户吐槽/开发机会",
+      "selectionReason": "入选原因：来源 Buzzing HN Ask 的信号强度 19/25；用户负反馈：吐槽；AI/工具关键词：workflow；热点场景：workflow。",
+      "nextAction": "建议：把这条负反馈当作开发机会处理，先追原帖评论确认高频痛点，再拆 MVP 替代方案：目标用户、现有 SaaS 不好用点、愿付费场景、可 1 周验证的最小功能。",
+      "opportunity": {
+        "type": "用户吐槽/开发机会",
+        "complaintHits": [
+          "吐槽"
+        ],
+        "contextHits": [
+          "workflow",
+          "工作流"
+        ]
+      }
+    },
+    {
+      "title": "Jonnyhlkw/muse-xkit ★508",
       "url": "https://github.com/Jonnyhlkw/muse-xkit",
       "source": "GitHub Trending Search",
       "summary": "Free, login-free X toolkit for AI agents: read posts & comments, search X in 5 languages, track trends & hot lists. No API key, no cookies — Python stdlib only.",
       "publishedAt": "2026-12-10T06:37:54Z",
-      "rawSignal": 31.500231689717076,
+      "rawSignal": 31.65374225869407,
       "id": "cb69ec57af76",
-      "score": 72,
+      "score": 71,
       "scoreBreakdown": {
         "signal": 25,
         "relevance": 14,
         "contentFit": 17,
         "business": 11,
-        "recency": 5
+        "recency": 4
       },
       "tags": [
         "ai",
@@ -183,37 +289,6 @@
       "recommendation": "公众号深度文 + SaaS 机会评估",
       "selectionReason": "入选原因：来源 GitHub Trending Search 的信号强度 25/25；AI/工具关键词：ai、agent；SaaS/商业关键词：api；内容适配关键词：tool。",
       "nextAction": "建议：先做 30 分钟资料核验，拆成“痛点 → 现有方案 → 商业化机会 → 可复制工作流”，再决定是否写公众号深度文。"
-    },
-    {
-      "title": "Browser in the Agent API",
-      "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
-      "source": "Hacker News",
-      "summary": "Browser in the Agent API",
-      "publishedAt": "2026-12-15T15:13:59Z",
-      "rawSignal": 23.416666666666664,
-      "id": "09d7cfbf636a",
-      "score": 69,
-      "scoreBreakdown": {
-        "signal": 23,
-        "relevance": 12,
-        "contentFit": 14,
-        "business": 11,
-        "recency": 8
-      },
-      "tags": [
-        "agent",
-        "api",
-        "browser"
-      ],
-      "angles": [
-        "AI 工具/工作流拆解",
-        "海外 SaaS 产品机会",
-        "浏览器 Agent 场景",
-        "小红书卡片：痛点-工具-结果"
-      ],
-      "recommendation": "小红书工具卡 + 实测教程",
-      "selectionReason": "入选原因：来源 Hacker News 的信号强度 23/25；AI/工具关键词：agent；SaaS/商业关键词：api；热点场景：agent、browser。",
-      "nextAction": "建议：做一张小红书卡片，标题突出具体人群和结果；同时找 2-3 个同类工具做实测对比。"
     },
     {
       "title": "mocasus/unprompted ★735",
@@ -251,12 +326,43 @@
       "nextAction": "建议：做一张小红书卡片，标题突出具体人群和结果；同时找 2-3 个同类工具做实测对比。"
     },
     {
-      "title": "DicSeek/gemlatch ★457",
+      "title": "Browser in the Agent API",
+      "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
+      "source": "Hacker News",
+      "summary": "Browser in the Agent API",
+      "publishedAt": "2026-12-15T15:13:59Z",
+      "rawSignal": 23.041666666666664,
+      "id": "09d7cfbf636a",
+      "score": 68,
+      "scoreBreakdown": {
+        "signal": 23,
+        "relevance": 12,
+        "contentFit": 14,
+        "business": 11,
+        "recency": 8
+      },
+      "tags": [
+        "agent",
+        "api",
+        "browser"
+      ],
+      "angles": [
+        "AI 工具/工作流拆解",
+        "海外 SaaS 产品机会",
+        "浏览器 Agent 场景",
+        "小红书卡片：痛点-工具-结果"
+      ],
+      "recommendation": "小红书工具卡 + 实测教程",
+      "selectionReason": "入选原因：来源 Hacker News 的信号强度 23/25；AI/工具关键词：agent；SaaS/商业关键词：api；热点场景：agent、browser。",
+      "nextAction": "建议：做一张小红书卡片，标题突出具体人群和结果；同时找 2-3 个同类工具做实测对比。"
+    },
+    {
+      "title": "DicSeek/gemlatch ★464",
       "url": "https://github.com/DicSeek/gemlatch",
       "source": "GitHub Trending Search",
       "summary": "Turn Gemini Web into a local Coding Agent or a 0-token-wait subagent for Claude Code, Cursor & Antigravity — Zero plugins, 100% official MCP, single Rust binary, any language, sandboxed patch & rollback | 把 Gemini 网页端变成你的本地 Coding Agent 与省额子代理",
       "publishedAt": "2026-11-30T11:27:43Z",
-      "rawSignal": 31.286923824030954,
+      "rawSignal": 31.339623623119632,
       "id": "4344476e63ed",
       "score": 68,
       "scoreBreakdown": {
@@ -285,12 +391,12 @@
       "nextAction": "建议：做一张小红书卡片，标题突出具体人群和结果；同时找 2-3 个同类工具做实测对比。"
     },
     {
-      "title": "bruceyan1028/discovery-one ★86",
+      "title": "bruceyan1028/discovery-one ★98",
       "url": "https://github.com/bruceyan1028/discovery-one",
       "source": "GitHub Trending Search",
       "summary": "面向 AI 从业者的多平台资讯聚合与行业情报平台。汇聚国内外新闻、论文、开源项目、社交动态、视频与播客，通过 AI 分析生成日报与周报，结合模型、产品与资本市场数据看板，持续追踪机构、人物和技术动向。支持自定义信源、飞书推送与 MCP/API 接入。 AI news aggregator & industry intelligence platform with daily/weekly briefings, dashboards, and entity tracking. Custom sources · Feishu · MCP/API.",
       "publishedAt": "2026-11-30T07:04:37Z",
-      "rawSignal": 25.516154020948946,
+      "rawSignal": 25.965081556780397,
       "id": "b61d255370d7",
       "score": 68,
       "scoreBreakdown": {
@@ -392,20 +498,91 @@
       }
     },
     {
-      "title": "51bodila/awesome-chatgpt-trading ★1164",
+      "title": "开源的约 30 MB Go 语言替代方案，替代 OpenAI Skydive",
+      "url": "https://github.com/web-casa/divemakeup",
+      "source": "Buzzing HN Front",
+      "summary": "Open-source 30 MB Go alternative to OpenAI Skydive (github.com) 13:30 ↑ 10 HN Points",
+      "publishedAt": "2026-12-18T06:07:43.063Z",
+      "rawSignal": 16,
+      "id": "75dcf071e3ca",
+      "score": 67,
+      "scoreBreakdown": {
+        "signal": 19,
+        "relevance": 12,
+        "contentFit": 14,
+        "business": 12,
+        "recency": 10
+      },
+      "tags": [
+        "ai",
+        "openai",
+        "用户吐槽",
+        "开发机会"
+      ],
+      "angles": [
+        "用户吐槽 → 开发机会",
+        "AI 工具/工作流拆解",
+        "小红书卡片：痛点-工具-结果"
+      ],
+      "recommendation": "用户吐槽/开发机会",
+      "selectionReason": "入选原因：来源 Buzzing HN Front 的信号强度 19/25；用户负反馈：替代；AI/工具关键词：ai、openai。",
+      "nextAction": "建议：把这条负反馈当作开发机会处理，先追原帖评论确认高频痛点，再拆 MVP 替代方案：目标用户、现有 SaaS 不好用点、愿付费场景、可 1 周验证的最小功能。",
+      "opportunity": {
+        "type": "用户吐槽/开发机会",
+        "complaintHits": [
+          "替代"
+        ],
+        "contextHits": [
+          "ai"
+        ]
+      }
+    },
+    {
+      "title": "xiaoguo123456/qc-meteo ★141",
+      "url": "https://github.com/xiaoguo123456/qc-meteo",
+      "source": "GitHub Trending Search",
+      "summary": "免费中国城市天气(3577城)、全国中央气象台实时预警、ECMWF/GFS/GRAPES数值预报与ERA5历史API · 零依赖CLI(qc-meteo) / AI Skill / Remote MCP Server",
+      "publishedAt": "2026-12-14T13:09:45Z",
+      "rawSignal": 27.21830675506445,
+      "id": "d05e5ba0b131",
+      "score": 67,
+      "scoreBreakdown": {
+        "signal": 25,
+        "relevance": 10,
+        "contentFit": 14,
+        "business": 11,
+        "recency": 7
+      },
+      "tags": [
+        "ai",
+        "api",
+        "mcp"
+      ],
+      "angles": [
+        "AI 工具/工作流拆解",
+        "海外 SaaS 产品机会",
+        "MCP 生态应用清单",
+        "小红书卡片：痛点-工具-结果"
+      ],
+      "recommendation": "小红书工具卡 + 实测教程",
+      "selectionReason": "入选原因：来源 GitHub Trending Search 的信号强度 25/25；AI/工具关键词：ai；SaaS/商业关键词：api；热点场景：mcp。",
+      "nextAction": "建议：做一张小红书卡片，标题突出具体人群和结果；同时找 2-3 个同类工具做实测对比。"
+    },
+    {
+      "title": "51bodila/awesome-chatgpt-trading ★1169",
       "url": "https://github.com/51bodila/awesome-chatgpt-trading",
       "source": "GitHub Trending Search",
       "summary": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.",
       "publishedAt": "2026-12-11T21:31:11Z",
-      "rawSignal": 34.5306074028963,
+      "rawSignal": 34.5454868939693,
       "id": "c67584a4b24b",
-      "score": 67,
+      "score": 66,
       "scoreBreakdown": {
         "signal": 25,
         "relevance": 18,
         "contentFit": 14,
         "business": 4,
-        "recency": 6
+        "recency": 5
       },
       "tags": [
         "ai",
@@ -419,36 +596,6 @@
       ],
       "recommendation": "小红书工具卡 + 实测教程",
       "selectionReason": "入选原因：来源 GitHub Trending Search 的信号强度 25/25；AI/工具关键词：ai、agent、gpt；热点场景：agent。",
-      "nextAction": "建议：做一张小红书卡片，标题突出具体人群和结果；同时找 2-3 个同类工具做实测对比。"
-    },
-    {
-      "title": "Retell Removed an Endpoint in July. My App Told Every Agency Their API Key Was Invalid.",
-      "url": "https://dev.to/nabeelbaghoor/retell-removed-an-endpoint-in-july-my-app-told-every-agency-their-api-key-was-invalid-3cgi",
-      "source": "Dev.to",
-      "summary": "VoiceDash, the white-label client portal I build for voice AI agencies, has an \"Import from Retell\"...",
-      "publishedAt": "2026-12-11T21:37:14Z",
-      "rawSignal": 21,
-      "id": "4dc6c41087e2",
-      "score": 66,
-      "scoreBreakdown": {
-        "signal": 21,
-        "relevance": 14,
-        "contentFit": 14,
-        "business": 11,
-        "recency": 6
-      },
-      "tags": [
-        "ai",
-        "voice",
-        "api"
-      ],
-      "angles": [
-        "AI 工具/工作流拆解",
-        "海外 SaaS 产品机会",
-        "小红书卡片：痛点-工具-结果"
-      ],
-      "recommendation": "小红书工具卡 + 实测教程",
-      "selectionReason": "入选原因：来源 Dev.to 的信号强度 21/25；AI/工具关键词：ai、voice；SaaS/商业关键词：api；热点场景：voice。",
       "nextAction": "建议：做一张小红书卡片，标题突出具体人群和结果；同时找 2-3 个同类工具做实测对比。"
     },
     {
@@ -484,52 +631,12 @@
       "nextAction": "建议：做一张小红书卡片，标题突出具体人群和结果；同时找 2-3 个同类工具做实测对比。"
     },
     {
-      "title": "我在自己的 AWS AI SRE 上测试了 40 种提示注入攻击，12 种奏效。随后我修复了问题。",
-      "url": "https://dev.to/aws-builders/i-tested-40-prompt-injection-attacks-on-my-aws-ai-sre-12-worked-then-i-fixed-it-1ojl",
-      "source": "Buzzing Dev.to",
-      "summary": "I Tested 40 Prompt Injection Attacks on My AWS AI SRE. 12 Worked. Then I Fixed It. (dev.to) 12-04",
-      "publishedAt": "2026-12-15T22:41:54.684Z",
-      "rawSignal": 16,
-      "id": "862067767f7a",
-      "score": 65,
-      "scoreBreakdown": {
-        "signal": 19,
-        "relevance": 8,
-        "contentFit": 17,
-        "business": 12,
-        "recency": 9
-      },
-      "tags": [
-        "ai",
-        "prompt",
-        "用户吐槽",
-        "开发机会"
-      ],
-      "angles": [
-        "用户吐槽 → 开发机会",
-        "AI 工具/工作流拆解",
-        "小红书卡片：痛点-工具-结果"
-      ],
-      "recommendation": "用户吐槽/开发机会",
-      "selectionReason": "入选原因：来源 Buzzing Dev.to 的信号强度 19/25；用户负反馈：问题；AI/工具关键词：ai；内容适配关键词：prompt。",
-      "nextAction": "建议：把这条负反馈当作开发机会处理，先追原帖评论确认高频痛点，再拆 MVP 替代方案：目标用户、现有 SaaS 不好用点、愿付费场景、可 1 周验证的最小功能。",
-      "opportunity": {
-        "type": "用户吐槽/开发机会",
-        "complaintHits": [
-          "问题"
-        ],
-        "contextHits": [
-          "ai"
-        ]
-      }
-    },
-    {
-      "title": "xsser/agx ★739",
+      "title": "xsser/agx ★747",
       "url": "https://github.com/xsser/agx",
       "source": "GitHub Trending Search",
       "summary": "2x your Antigravity & Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex AI SDK & Terminal TUI.",
       "publishedAt": "2026-12-12T09:11:12Z",
-      "rawSignal": 32.95385375784781,
+      "rawSignal": 32.991212782915696,
       "id": "ee508c9c3b9c",
       "score": 65,
       "scoreBreakdown": {
@@ -550,48 +657,17 @@
         "MCP 生态应用清单",
         "小红书卡片：痛点-工具-结果"
       ],
-      "recommendation": "小红书工具卡 + 实测教程",
-      "selectionReason": "入选原因：来源 GitHub Trending Search 的信号强度 25/25；AI/工具关键词：ai、agent、gemini；热点场景：agent、mcp。",
-      "nextAction": "建议：做一张小红书卡片，标题突出具体人群和结果；同时找 2-3 个同类工具做实测对比。"
-    },
-    {
-      "title": "PostHog/tastelab ★467",
-      "url": "https://github.com/PostHog/tastelab",
-      "source": "GitHub Trending Search",
-      "summary": "Interactive design, motion, and UI copy calibration server for humans and AI coding agents",
-      "publishedAt": "2026-12-09T00:20:38Z",
-      "rawSignal": 31.361966824592994,
-      "id": "29ebedade28e",
-      "score": 65,
-      "scoreBreakdown": {
-        "signal": 25,
-        "relevance": 18,
-        "contentFit": 14,
-        "business": 4,
-        "recency": 4
-      },
-      "tags": [
-        "ai",
-        "agent",
-        "coding",
-        "design"
-      ],
-      "angles": [
-        "AI 工具/工作流拆解",
-        "AI 编程提效实测",
-        "小红书卡片：痛点-工具-结果"
-      ],
       "recommendation": "快讯/素材池追踪",
-      "selectionReason": "入选原因：来源 GitHub Trending Search 的信号强度 25/25；AI/工具关键词：ai、agent、coding；热点场景：agent、coding、design。",
+      "selectionReason": "入选原因：来源 GitHub Trending Search 的信号强度 25/25；AI/工具关键词：ai、agent、gemini；热点场景：agent、mcp。",
       "nextAction": "建议：先放入素材池追踪 24-48 小时，观察是否有二次传播、竞品跟进或用户评论痛点。"
     },
     {
-      "title": "melih-unsal/nightskill ★38",
+      "title": "melih-unsal/nightskill ★39",
       "url": "https://github.com/melih-unsal/nightskill",
       "source": "GitHub Trending Search",
       "summary": "Open-source agent that learns any desktop or web app overnight. It explores the app through accessibility APIs with a vision fallback, then writes SKILL.md files and MCP servers your agents can use.",
       "publishedAt": "2026-12-10T21:18:06Z",
-      "rawSignal": 22.728516856211993,
+      "rawSignal": 22.8164799306237,
       "id": "00165eb70ccd",
       "score": 65,
       "scoreBreakdown": {
@@ -617,12 +693,42 @@
       "nextAction": "建议：先放入素材池追踪 24-48 小时，观察是否有二次传播、竞品跟进或用户评论痛点。"
     },
     {
-      "title": "mikutyan4/P-Accept ★1297",
+      "title": "Retell Removed an Endpoint in July. My App Told Every Agency Their API Key Was Invalid.",
+      "url": "https://dev.to/nabeelbaghoor/retell-removed-an-endpoint-in-july-my-app-told-every-agency-their-api-key-was-invalid-3cgi",
+      "source": "Dev.to",
+      "summary": "VoiceDash, the white-label client portal I build for voice AI agencies, has an \"Import from Retell\"...",
+      "publishedAt": "2026-12-11T21:37:14Z",
+      "rawSignal": 21,
+      "id": "4dc6c41087e2",
+      "score": 65,
+      "scoreBreakdown": {
+        "signal": 21,
+        "relevance": 14,
+        "contentFit": 14,
+        "business": 11,
+        "recency": 5
+      },
+      "tags": [
+        "ai",
+        "voice",
+        "api"
+      ],
+      "angles": [
+        "AI 工具/工作流拆解",
+        "海外 SaaS 产品机会",
+        "小红书卡片：痛点-工具-结果"
+      ],
+      "recommendation": "小红书工具卡 + 实测教程",
+      "selectionReason": "入选原因：来源 Dev.to 的信号强度 21/25；AI/工具关键词：ai、voice；SaaS/商业关键词：api；热点场景：voice。",
+      "nextAction": "建议：做一张小红书卡片，标题突出具体人群和结果；同时找 2-3 个同类工具做实测对比。"
+    },
+    {
+      "title": "mikutyan4/P-Accept ★1339",
       "url": "https://github.com/mikutyan4/P-Accept",
       "source": "GitHub Trending Search",
       "summary": "Calibrated paper acceptance probability & positioning for top AI conferences (ICLR, NeurIPS, ICML) with zero-shot transfer to architecture venues — blind peer-anchored ranking, local Web GUI, and Codex/Claude/Gemini Agent Skill.",
       "publishedAt": "2026-12-08T08:20:41Z",
-      "rawSignal": 34.9061975397148,
+      "rawSignal": 35,
       "id": "6e3b7926ad2f",
       "score": 64,
       "scoreBreakdown": {
@@ -647,34 +753,34 @@
       "nextAction": "建议：先放入素材池追踪 24-48 小时，观察是否有二次传播、竞品跟进或用户评论痛点。"
     },
     {
-      "title": "JamesZhaoY/jinghong ★101",
-      "url": "https://github.com/JamesZhaoY/jinghong",
+      "title": "PostHog/tastelab ★478",
+      "url": "https://github.com/PostHog/tastelab",
       "source": "GitHub Trending Search",
-      "summary": "翩若惊鸿，落地无声 · Air-gapped Docker AI workbench for stealth browser automation & reverse engineering (Camoufox + REA + Multi-Protocol Proxy Pool + Built-in Dual Mailbox + Multi-Protocol Streaming LLM)",
-      "publishedAt": "2026-12-10T09:53:18Z",
-      "rawSignal": 26.06880137409534,
-      "id": "0b5239312dae",
+      "summary": "Interactive design, motion, and UI copy calibration server for humans and AI coding agents",
+      "publishedAt": "2026-12-09T00:20:38Z",
+      "rawSignal": 31.442684107316506,
+      "id": "29ebedade28e",
       "score": 64,
       "scoreBreakdown": {
         "signal": 25,
-        "relevance": 16,
+        "relevance": 18,
         "contentFit": 14,
         "business": 4,
-        "recency": 5
+        "recency": 3
       },
       "tags": [
         "ai",
-        "llm",
-        "automation",
-        "browser"
+        "agent",
+        "coding",
+        "design"
       ],
       "angles": [
         "AI 工具/工作流拆解",
-        "浏览器 Agent 场景",
+        "AI 编程提效实测",
         "小红书卡片：痛点-工具-结果"
       ],
       "recommendation": "快讯/素材池追踪",
-      "selectionReason": "入选原因：来源 GitHub Trending Search 的信号强度 25/25；AI/工具关键词：ai、llm、automation；热点场景：automation、browser。",
+      "selectionReason": "入选原因：来源 GitHub Trending Search 的信号强度 25/25；AI/工具关键词：ai、agent、coding；热点场景：agent、coding、design。",
       "nextAction": "建议：先放入素材池追踪 24-48 小时，观察是否有二次传播、竞品跟进或用户评论痛点。"
     },
     {
@@ -719,12 +825,12 @@
       }
     },
     {
-      "title": "agnogad/ohmyrust ★564",
+      "title": "agnogad/ohmyrust ★566",
       "url": "https://github.com/agnogad/ohmyrust",
       "source": "GitHub Trending Search",
       "summary": "AI coding agent skill & zero-dep CLI toolkit for Rust build caching, fast iteration, strict Clippy lints, GPU GUI (rune), and verified porting.",
       "publishedAt": "2026-12-05T20:30:32Z",
-      "rawSignal": 32.01638758255551,
+      "rawSignal": 32.02866447114325,
       "id": "33412a1a55d2",
       "score": 63,
       "scoreBreakdown": {
@@ -750,12 +856,43 @@
       "nextAction": "建议：先放入素材池追踪 24-48 小时，观察是否有二次传播、竞品跟进或用户评论痛点。"
     },
     {
-      "title": "AmajinXLab/gemini-pc-agent ★378",
+      "title": "JamesZhaoY/jinghong ★103",
+      "url": "https://github.com/JamesZhaoY/jinghong",
+      "source": "GitHub Trending Search",
+      "summary": "翩若惊鸿，落地无声 · Air-gapped Docker AI workbench for stealth browser automation & reverse engineering (Camoufox + REA + Multi-Protocol Proxy Pool + Built-in Dual Mailbox + Multi-Protocol Streaming LLM)",
+      "publishedAt": "2026-12-10T09:53:18Z",
+      "rawSignal": 26.136266714390242,
+      "id": "0b5239312dae",
+      "score": 63,
+      "scoreBreakdown": {
+        "signal": 25,
+        "relevance": 16,
+        "contentFit": 14,
+        "business": 4,
+        "recency": 4
+      },
+      "tags": [
+        "ai",
+        "llm",
+        "automation",
+        "browser"
+      ],
+      "angles": [
+        "AI 工具/工作流拆解",
+        "浏览器 Agent 场景",
+        "小红书卡片：痛点-工具-结果"
+      ],
+      "recommendation": "快讯/素材池追踪",
+      "selectionReason": "入选原因：来源 GitHub Trending Search 的信号强度 25/25；AI/工具关键词：ai、llm、automation；热点场景：automation、browser。",
+      "nextAction": "建议：先放入素材池追踪 24-48 小时，观察是否有二次传播、竞品跟进或用户评论痛点。"
+    },
+    {
+      "title": "AmajinXLab/gemini-pc-agent ★382",
       "url": "https://github.com/AmajinXLab/gemini-pc-agent",
       "source": "GitHub Trending Search",
       "summary": "MCP server + Local Admin Dashboard to let Gemini Web safely control a Windows - Linux PC",
       "publishedAt": "2026-12-02T16:25:23Z",
-      "rawSignal": 30.629113679744577,
+      "rawSignal": 30.665590191748983,
       "id": "c77203457151",
       "score": 63,
       "scoreBreakdown": {
@@ -782,12 +919,12 @@
       "nextAction": "建议：先放入素材池追踪 24-48 小时，观察是否有二次传播、竞品跟进或用户评论痛点。"
     },
     {
-      "title": "kasonye/browser-pilot ★165",
+      "title": "kasonye/browser-pilot ★166",
       "url": "https://github.com/kasonye/browser-pilot",
       "source": "GitHub Trending Search",
       "summary": "Ultra-fast, high-accuracy native CDP interactive browser QA engine & MCP server for AI coding agents.",
       "publishedAt": "2026-12-02T08:55:44Z",
-      "rawSignal": 27.76086470432044,
+      "rawSignal": 27.781731769180666,
       "id": "fdda617aedcb",
       "score": 63,
       "scoreBreakdown": {
@@ -815,43 +952,43 @@
       "nextAction": "建议：先放入素材池追踪 24-48 小时，观察是否有二次传播、竞品跟进或用户评论痛点。"
     },
     {
-      "title": "I Just Wanted a Browser Translator That Felt Right ☕",
-      "url": "https://dev.to/thethirdcup/i-just-wanted-a-browser-translator-that-felt-right-4dki",
+      "title": "Clueso Lets You Edit Video by Chatting: Pricing, Export Limits, and When Fliki Is Cheaper",
+      "url": "https://dev.to/paullovelace/clueso-lets-you-edit-video-by-chatting-pricing-export-limits-and-when-fliki-is-cheaper-5a96",
       "source": "Dev.to",
-      "summary": "An AI did most of the coding. I brought the ideas, tried each version, and kept asking for one more...",
-      "publishedAt": "2026-12-14T11:19:51Z",
-      "rawSignal": 28,
-      "id": "c0864afd3bca",
+      "summary": "Clueso launched on Product Hunt on December 17, 2026 with the simplest pitch in video tools right...",
+      "publishedAt": "2026-12-17T17:42:06Z",
+      "rawSignal": 14.4,
+      "id": "58dabb57f3ba",
       "score": 63,
       "scoreBreakdown": {
-        "signal": 25,
+        "signal": 14,
         "relevance": 12,
-        "contentFit": 14,
-        "business": 4,
-        "recency": 8
+        "contentFit": 17,
+        "business": 10,
+        "recency": 10
       },
       "tags": [
-        "ai",
-        "coding",
-        "browser"
+        "video",
+        "launch",
+        "product hunt",
+        "tool"
       ],
       "angles": [
         "AI 工具/工作流拆解",
-        "AI 编程提效实测",
-        "浏览器 Agent 场景",
+        "独立开发者/增长案例",
         "小红书卡片：痛点-工具-结果"
       ],
-      "recommendation": "快讯/素材池追踪",
-      "selectionReason": "入选原因：来源 Dev.to 的信号强度 25/25；AI/工具关键词：ai、coding；热点场景：browser、coding。",
-      "nextAction": "建议：先放入素材池追踪 24-48 小时，观察是否有二次传播、竞品跟进或用户评论痛点。"
+      "recommendation": "独立开发案例库",
+      "selectionReason": "入选原因：来源 Dev.to 的信号强度 14/25；AI/工具关键词：video；独立开发/增长关键词：launch、product hunt；内容适配关键词：tool。",
+      "nextAction": "建议：加入案例库，补充创始人、定价、获客渠道和 MRR/增长线索，用作后续选题或产品机会素材。"
     },
     {
-      "title": "danielarum740-lab/coregold-usdt-vcc-astronomer-astro-llm-gateway-airflow-automation-budget-guide ★57",
+      "title": "danielarum740-lab/coregold-usdt-vcc-astronomer-astro-llm-gateway-airflow-automation-budget-guide ★59",
       "url": "https://github.com/danielarum740-lab/coregold-usdt-vcc-astronomer-astro-llm-gateway-airflow-automation-budget-guide",
       "source": "GitHub Trending Search",
       "summary": "数据调度平台 Astronomer 正式为旗下 Astro 平台上线 AI 工作流能力与统一管理成本的 Astro LLM Gateway——深度拆解数据工程师与自动化开发者在跑定时 ETL、AI 数据清洗流时，怎么用 CoreGold 虚拟卡 做好清算层预算封顶。",
       "publishedAt": "2026-12-12T07:13:09Z",
-      "rawSignal": 24.1074239485035,
+      "rawSignal": 24.22521000306915,
       "id": "8025316c7dbc",
       "score": 62,
       "scoreBreakdown": {
@@ -873,128 +1010,6 @@
       "recommendation": "快讯/素材池追踪",
       "selectionReason": "入选原因：来源 GitHub Trending Search 的信号强度 24/25；AI/工具关键词：ai、llm、automation；热点场景：automation。",
       "nextAction": "建议：先放入素材池追踪 24-48 小时，观察是否有二次传播、竞品跟进或用户评论痛点。"
-    },
-    {
-      "title": "LambdaTest/embody ★109",
-      "url": "https://github.com/LambdaTest/embody",
-      "source": "GitHub Trending Search",
-      "summary": "TestMu Embody Agent Cloud: an agent sandbox that gives AI agents real Macs with the iOS Simulator, Linux machines, Android emulators, and real iPhones and Android phones, through one MCP server.",
-      "publishedAt": "2026-12-14T10:20:03Z",
-      "rawSignal": 26.3311414812658,
-      "id": "512c5cec1022",
-      "score": 62,
-      "scoreBreakdown": {
-        "signal": 25,
-        "relevance": 12,
-        "contentFit": 14,
-        "business": 4,
-        "recency": 7
-      },
-      "tags": [
-        "ai",
-        "agent",
-        "mcp"
-      ],
-      "angles": [
-        "AI 工具/工作流拆解",
-        "MCP 生态应用清单",
-        "小红书卡片：痛点-工具-结果"
-      ],
-      "recommendation": "快讯/素材池追踪",
-      "selectionReason": "入选原因：来源 GitHub Trending Search 的信号强度 25/25；AI/工具关键词：ai、agent；热点场景：agent、mcp。",
-      "nextAction": "建议：先放入素材池追踪 24-48 小时，观察是否有二次传播、竞品跟进或用户评论痛点。"
-    },
-    {
-      "title": "clipy-recorder/video-to-markdown ★461",
-      "url": "https://github.com/clipy-recorder/video-to-markdown",
-      "source": "GitHub Trending Search",
-      "summary": "Convert any video to Markdown for AI agents: YouTube, Loom or MP4 to a timestamped transcript, key moments and screenshots. Open source, no account. Powered by Clipy.",
-      "publishedAt": "2026-12-06T09:09:07Z",
-      "rawSignal": 31.317135804449006,
-      "id": "3462c9f267f7",
-      "score": 61,
-      "scoreBreakdown": {
-        "signal": 25,
-        "relevance": 16,
-        "contentFit": 14,
-        "business": 4,
-        "recency": 2
-      },
-      "tags": [
-        "ai",
-        "agent",
-        "video"
-      ],
-      "angles": [
-        "AI 工具/工作流拆解",
-        "小红书卡片：痛点-工具-结果"
-      ],
-      "recommendation": "快讯/素材池追踪",
-      "selectionReason": "入选原因：来源 GitHub Trending Search 的信号强度 25/25；AI/工具关键词：ai、agent、video；热点场景：agent、video。",
-      "nextAction": "建议：先放入素材池追踪 24-48 小时，观察是否有二次传播、竞品跟进或用户评论痛点。"
-    },
-    {
-      "title": "daugf2527/maiyulao-cad ★406",
-      "url": "https://github.com/daugf2527/maiyulao-cad",
-      "source": "GitHub Trending Search",
-      "summary": "Draw, edit, inspect and measure DWG/DXF | 卖鱼佬看图王 · AI 绘图、改图、算量与审图。Pure Rust MCP server & CLI for Claude Code, Cursor, Codex and Gemini. No AutoCAD or ODA required. BOM, dimensions, vector PDF, diff, GIS tiles | QQ群 450053762",
-      "publishedAt": "2026-12-09T00:13:59Z",
-      "rawSignal": 30.87675527380176,
-      "id": "414df9632828",
-      "score": 61,
-      "scoreBreakdown": {
-        "signal": 25,
-        "relevance": 14,
-        "contentFit": 14,
-        "business": 4,
-        "recency": 4
-      },
-      "tags": [
-        "ai",
-        "claude",
-        "gemini",
-        "mcp"
-      ],
-      "angles": [
-        "AI 工具/工作流拆解",
-        "MCP 生态应用清单",
-        "小红书卡片：痛点-工具-结果"
-      ],
-      "recommendation": "快讯/素材池追踪",
-      "selectionReason": "入选原因：来源 GitHub Trending Search 的信号强度 25/25；AI/工具关键词：ai、claude、gemini；热点场景：mcp。",
-      "nextAction": "建议：先放入素材池追踪 24-48 小时，观察是否有二次传播、竞品跟进或用户评论痛点。"
-    },
-    {
-      "title": "poliucode/antigravity-codex-mcp ★167",
-      "url": "https://github.com/poliucode/antigravity-codex-mcp",
-      "source": "GitHub Trending Search",
-      "summary": "Antigravity Model Hub — Local Codex, DeepSeek & OpenAI-compatible multi-model MCP server with Model Hub dashboard & live Task Status sidebar.",
-      "publishedAt": "2026-11-29T05:48:06Z",
-      "rawSignal": 27.802474253806903,
-      "id": "1ba8c09402d9",
-      "score": 61,
-      "scoreBreakdown": {
-        "signal": 25,
-        "relevance": 14,
-        "contentFit": 14,
-        "business": 8,
-        "recency": 0
-      },
-      "tags": [
-        "ai",
-        "openai",
-        "dashboard",
-        "mcp"
-      ],
-      "angles": [
-        "AI 工具/工作流拆解",
-        "海外 SaaS 产品机会",
-        "MCP 生态应用清单",
-        "小红书卡片：痛点-工具-结果"
-      ],
-      "recommendation": "快讯/素材池追踪",
-      "selectionReason": "入选原因：来源 GitHub Trending Search 的信号强度 25/25；AI/工具关键词：ai、openai；SaaS/商业关键词：dashboard；热点场景：mcp。",
-      "nextAction": "建议：先放入素材池追踪 24-48 小时，观察是否有二次传播、竞品跟进或用户评论痛点。"
     }
   ],
   "opportunityItems": [
@@ -1006,7 +1021,7 @@
       "publishedAt": "2026-12-15T14:42:19Z",
       "rawSignal": 14.2,
       "id": "ac353f9040a0",
-      "score": 78,
+      "score": 77,
       "scoreBreakdown": {
         "signal": 17,
         "relevance": 16,
@@ -1086,6 +1101,46 @@
       }
     },
     {
+      "title": "吐槽一下我的工作流：我强迫我的前沿模型和本地模型一起工作",
+      "url": "https://news.ycombinator.com/item?id=50947925",
+      "source": "Buzzing HN Ask",
+      "summary": "Roast my workflow: I force my frontier models to work with local models (news.ycombinator.com) 15:06 ↑ 1 HN Points",
+      "publishedAt": "2026-12-18T07:11:51.071Z",
+      "rawSignal": 16,
+      "id": "9397aa560122",
+      "score": 72,
+      "scoreBreakdown": {
+        "signal": 19,
+        "relevance": 10,
+        "contentFit": 18,
+        "business": 15,
+        "recency": 10
+      },
+      "tags": [
+        "workflow",
+        "用户吐槽",
+        "开发机会"
+      ],
+      "angles": [
+        "用户吐槽 → 开发机会",
+        "AI 工具/工作流拆解",
+        "小红书卡片：痛点-工具-结果"
+      ],
+      "recommendation": "用户吐槽/开发机会",
+      "selectionReason": "入选原因：来源 Buzzing HN Ask 的信号强度 19/25；用户负反馈：吐槽；AI/工具关键词：workflow；热点场景：workflow。",
+      "nextAction": "建议：把这条负反馈当作开发机会处理，先追原帖评论确认高频痛点，再拆 MVP 替代方案：目标用户、现有 SaaS 不好用点、愿付费场景、可 1 周验证的最小功能。",
+      "opportunity": {
+        "type": "用户吐槽/开发机会",
+        "complaintHits": [
+          "吐槽"
+        ],
+        "contextHits": [
+          "workflow",
+          "工作流"
+        ]
+      }
+    },
+    {
       "title": "用ChatGPT编写氛围代码简直痛苦至极，但我居然完成了一个项目",
       "url": "https://old.reddit.com/r/SideProject/comments/1qxqphw/vibe_coding_with_chatgpt_is_painfully_hard_but_i/",
       "source": "Buzzing SideProject",
@@ -1129,24 +1184,24 @@
       }
     },
     {
-      "title": "我在自己的 AWS AI SRE 上测试了 40 种提示注入攻击，12 种奏效。随后我修复了问题。",
-      "url": "https://dev.to/aws-builders/i-tested-40-prompt-injection-attacks-on-my-aws-ai-sre-12-worked-then-i-fixed-it-1ojl",
-      "source": "Buzzing Dev.to",
-      "summary": "I Tested 40 Prompt Injection Attacks on My AWS AI SRE. 12 Worked. Then I Fixed It. (dev.to) 12-04",
-      "publishedAt": "2026-12-15T22:41:54.684Z",
+      "title": "开源的约 30 MB Go 语言替代方案，替代 OpenAI Skydive",
+      "url": "https://github.com/web-casa/divemakeup",
+      "source": "Buzzing HN Front",
+      "summary": "Open-source 30 MB Go alternative to OpenAI Skydive (github.com) 13:30 ↑ 10 HN Points",
+      "publishedAt": "2026-12-18T06:07:43.063Z",
       "rawSignal": 16,
-      "id": "862067767f7a",
-      "score": 65,
+      "id": "75dcf071e3ca",
+      "score": 67,
       "scoreBreakdown": {
         "signal": 19,
-        "relevance": 8,
-        "contentFit": 17,
+        "relevance": 12,
+        "contentFit": 14,
         "business": 12,
-        "recency": 9
+        "recency": 10
       },
       "tags": [
         "ai",
-        "prompt",
+        "openai",
         "用户吐槽",
         "开发机会"
       ],
@@ -1156,12 +1211,12 @@
         "小红书卡片：痛点-工具-结果"
       ],
       "recommendation": "用户吐槽/开发机会",
-      "selectionReason": "入选原因：来源 Buzzing Dev.to 的信号强度 19/25；用户负反馈：问题；AI/工具关键词：ai；内容适配关键词：prompt。",
+      "selectionReason": "入选原因：来源 Buzzing HN Front 的信号强度 19/25；用户负反馈：替代；AI/工具关键词：ai、openai。",
       "nextAction": "建议：把这条负反馈当作开发机会处理，先追原帖评论确认高频痛点，再拆 MVP 替代方案：目标用户、现有 SaaS 不好用点、愿付费场景、可 1 周验证的最小功能。",
       "opportunity": {
         "type": "用户吐槽/开发机会",
         "complaintHits": [
-          "问题"
+          "替代"
         ],
         "contextHits": [
           "ai"
@@ -1297,43 +1352,6 @@
       }
     },
     {
-      "title": "Show HN: Readwise 的更好开源替代品",
-      "url": "https://heycurio.app/",
-      "source": "Buzzing Show HN",
-      "summary": "A better open-source alternative of Readwise (heycurio.app) 07:00 ↑ 2 HN Points",
-      "publishedAt": "2026-12-17T23:11:41.429Z",
-      "rawSignal": 16,
-      "id": "e03581e4a941",
-      "score": 54,
-      "scoreBreakdown": {
-        "signal": 19,
-        "relevance": 4,
-        "contentFit": 9,
-        "business": 12,
-        "recency": 10
-      },
-      "tags": [
-        "用户吐槽",
-        "开发机会"
-      ],
-      "angles": [
-        "用户吐槽 → 开发机会",
-        "小红书卡片：痛点-工具-结果"
-      ],
-      "recommendation": "用户吐槽/开发机会",
-      "selectionReason": "入选原因：来源 Buzzing Show HN 的信号强度 19/25；用户负反馈：替代。",
-      "nextAction": "建议：把这条负反馈当作开发机会处理，先追原帖评论确认高频痛点，再拆 MVP 替代方案：目标用户、现有 SaaS 不好用点、愿付费场景、可 1 周验证的最小功能。",
-      "opportunity": {
-        "type": "用户吐槽/开发机会",
-        "complaintHits": [
-          "替代"
-        ],
-        "contextHits": [
-          "app"
-        ]
-      }
-    },
-    {
       "title": "我一年前就提出了这个问题，至今仍无人能回答：“我们实现了代码编写自动化。但谁来理解这个系统？”",
       "url": "https://dev.to/marcosomma/i-ask-this-question-1-year-ago-and-still-no-one-is-able-to-answer-it-we-automated-writing-code-4cgb",
       "source": "Buzzing Dev.to",
@@ -1341,13 +1359,13 @@
       "publishedAt": "2026-12-17T11:27:40.202Z",
       "rawSignal": 16,
       "id": "9d748d3fe4cc",
-      "score": 54,
+      "score": 53,
       "scoreBreakdown": {
         "signal": 19,
         "relevance": 4,
         "contentFit": 9,
         "business": 12,
-        "recency": 10
+        "recency": 9
       },
       "tags": [
         "用户吐槽",
@@ -1369,9 +1387,210 @@
           "自动化"
         ]
       }
+    },
+    {
+      "title": "我开发了一个\"免登录\"的GIF转Lottie工具，以此摆脱对After Effects的依赖。刚获得首批付费客户，现需征询意见：当前功能是否存在缺失？",
+      "url": "https://old.reddit.com/r/SideProject/comments/1qxhxw6/i_built_a_nologin_gif_to_lottie_converter_to/",
+      "source": "Buzzing SideProject",
+      "summary": "I built a \"No-Login\" GIF to Lottie converter to escape After Effects. Just got my first paying customers and need advice on what''s missing. (old.reddit.com) 02-06 ↑ 3 Reddit Upvotes",
+      "publishedAt": "2026-02-06T18:56:51.980Z",
+      "rawSignal": 16,
+      "id": "79b14559b58a",
+      "score": 52,
+      "scoreBreakdown": {
+        "signal": 19,
+        "relevance": 8,
+        "contentFit": 9,
+        "business": 16,
+        "recency": 0
+      },
+      "tags": [
+        "customer",
+        "用户吐槽",
+        "开发机会"
+      ],
+      "angles": [
+        "用户吐槽 → 开发机会",
+        "海外 SaaS 产品机会",
+        "小红书卡片：痛点-工具-结果"
+      ],
+      "recommendation": "用户吐槽/开发机会",
+      "selectionReason": "入选原因：来源 Buzzing SideProject 的信号强度 19/25；用户负反馈：missing；SaaS/商业关键词：customer。",
+      "nextAction": "建议：把这条负反馈当作开发机会处理，先追原帖评论确认高频痛点，再拆 MVP 替代方案：目标用户、现有 SaaS 不好用点、愿付费场景、可 1 周验证的最小功能。",
+      "opportunity": {
+        "type": "用户吐槽/开发机会",
+        "complaintHits": [
+          "missing"
+        ],
+        "contextHits": [
+          "工具"
+        ]
+      }
     }
   ],
   "byAction": {
+    "公众号深度文 + SaaS 机会评估": [
+      {
+        "title": "xuliang2024/lowb ★390",
+        "url": "https://github.com/xuliang2024/lowb",
+        "source": "GitHub Trending Search",
+        "summary": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription & API relay price comparison tracker.",
+        "publishedAt": "2026-12-16T14:46:24Z",
+        "rawSignal": 30.737414059166934,
+        "id": "3db99e356c52",
+        "score": 88,
+        "scoreBreakdown": {
+          "signal": 25,
+          "relevance": 25,
+          "contentFit": 14,
+          "business": 15,
+          "recency": 9
+        },
+        "tags": [
+          "ai",
+          "agent",
+          "gpt",
+          "claude",
+          "gemini",
+          "api",
+          "subscription"
+        ],
+        "angles": [
+          "AI 工具/工作流拆解",
+          "海外 SaaS 产品机会",
+          "小红书卡片：痛点-工具-结果"
+        ],
+        "recommendation": "公众号深度文 + SaaS 机会评估",
+        "selectionReason": "入选原因：来源 GitHub Trending Search 的信号强度 25/25；AI/工具关键词：ai、agent、gpt；SaaS/商业关键词：api、subscription；热点场景：agent。",
+        "nextAction": "建议：先做 30 分钟资料核验，拆成“痛点 → 现有方案 → 商业化机会 → 可复制工作流”，再决定是否写公众号深度文。"
+      },
+      {
+        "title": "huizhi-ai/AI-IAM ★514",
+        "url": "https://github.com/huizhi-ai/AI-IAM",
+        "source": "GitHub Trending Search",
+        "summary": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
+        "publishedAt": "2026-12-16T08:59:17Z",
+        "rawSignal": 31.69445783232953,
+        "id": "571c10a57c86",
+        "score": 75,
+        "scoreBreakdown": {
+          "signal": 25,
+          "relevance": 16,
+          "contentFit": 14,
+          "business": 11,
+          "recency": 9
+        },
+        "tags": [
+          "ai",
+          "agent",
+          "api",
+          "mcp"
+        ],
+        "angles": [
+          "AI 工具/工作流拆解",
+          "海外 SaaS 产品机会",
+          "MCP 生态应用清单",
+          "小红书卡片：痛点-工具-结果"
+        ],
+        "recommendation": "公众号深度文 + SaaS 机会评估",
+        "selectionReason": "入选原因：来源 GitHub Trending Search 的信号强度 25/25；AI/工具关键词：ai、agent；SaaS/商业关键词：api；热点场景：agent、mcp。",
+        "nextAction": "建议：先做 30 分钟资料核验，拆成“痛点 → 现有方案 → 商业化机会 → 可复制工作流”，再决定是否写公众号深度文。"
+      },
+      {
+        "title": "Gemini Decision 2 vs Gemini Decision 1: Same Price, Sharper Answers",
+        "url": "https://dev.to/gde/gemini-decision-2-vs-gemini-decision-1-same-price-sharper-answers-124j",
+        "source": "Dev.to",
+        "summary": "Gemini Decision 2 replaces Decision 1 on the Gemini Decisions API at the same price. Six benchmark runs per model on 48 labelled support tickets, a 1 to 100 question latency test, new confidence cutoffs, and an ADK agent switched over and tested in the terminal and the web UI.",
+        "publishedAt": "2026-12-16T22:04:09Z",
+        "rawSignal": 18,
+        "id": "2e6b263e1034",
+        "score": 74,
+        "scoreBreakdown": {
+          "signal": 18,
+          "relevance": 18,
+          "contentFit": 14,
+          "business": 15,
+          "recency": 9
+        },
+        "tags": [
+          "agent",
+          "gemini",
+          "api",
+          "support"
+        ],
+        "angles": [
+          "AI 工具/工作流拆解",
+          "海外 SaaS 产品机会",
+          "小红书卡片：痛点-工具-结果"
+        ],
+        "recommendation": "公众号深度文 + SaaS 机会评估",
+        "selectionReason": "入选原因：来源 Dev.to 的信号强度 18/25；AI/工具关键词：agent、gemini；SaaS/商业关键词：api、support；热点场景：agent。",
+        "nextAction": "建议：先做 30 分钟资料核验，拆成“痛点 → 现有方案 → 商业化机会 → 可复制工作流”，再决定是否写公众号深度文。"
+      },
+      {
+        "title": "rustyardorg/rustyard ★245",
+        "url": "https://github.com/rustyardorg/rustyard",
+        "source": "GitHub Trending Search",
+        "summary": "Free, open-source app store and package manager for Rust apps. Find Rust alternatives to programs you use (VS Code → Zed, grep → ripgrep) and install them on Windows, macOS and Linux. Includes an MCP server for AI agents, a REST API and an open registry.",
+        "publishedAt": "2026-12-14T13:17:13Z",
+        "rawSignal": 29.127480856827034,
+        "id": "27dcee7b0d13",
+        "score": 73,
+        "scoreBreakdown": {
+          "signal": 25,
+          "relevance": 16,
+          "contentFit": 14,
+          "business": 11,
+          "recency": 7
+        },
+        "tags": [
+          "ai",
+          "agent",
+          "api",
+          "mcp"
+        ],
+        "angles": [
+          "AI 工具/工作流拆解",
+          "海外 SaaS 产品机会",
+          "MCP 生态应用清单",
+          "小红书卡片：痛点-工具-结果"
+        ],
+        "recommendation": "公众号深度文 + SaaS 机会评估",
+        "selectionReason": "入选原因：来源 GitHub Trending Search 的信号强度 25/25；AI/工具关键词：ai、agent；SaaS/商业关键词：api；热点场景：agent、mcp。",
+        "nextAction": "建议：先做 30 分钟资料核验，拆成“痛点 → 现有方案 → 商业化机会 → 可复制工作流”，再决定是否写公众号深度文。"
+      },
+      {
+        "title": "Jonnyhlkw/muse-xkit ★508",
+        "url": "https://github.com/Jonnyhlkw/muse-xkit",
+        "source": "GitHub Trending Search",
+        "summary": "Free, login-free X toolkit for AI agents: read posts & comments, search X in 5 languages, track trends & hot lists. No API key, no cookies — Python stdlib only.",
+        "publishedAt": "2026-12-10T06:37:54Z",
+        "rawSignal": 31.65374225869407,
+        "id": "cb69ec57af76",
+        "score": 71,
+        "scoreBreakdown": {
+          "signal": 25,
+          "relevance": 14,
+          "contentFit": 17,
+          "business": 11,
+          "recency": 4
+        },
+        "tags": [
+          "ai",
+          "agent",
+          "api",
+          "tool"
+        ],
+        "angles": [
+          "AI 工具/工作流拆解",
+          "海外 SaaS 产品机会",
+          "小红书卡片：痛点-工具-结果"
+        ],
+        "recommendation": "公众号深度文 + SaaS 机会评估",
+        "selectionReason": "入选原因：来源 GitHub Trending Search 的信号强度 25/25；AI/工具关键词：ai、agent；SaaS/商业关键词：api；内容适配关键词：tool。",
+        "nextAction": "建议：先做 30 分钟资料核验，拆成“痛点 → 现有方案 → 商业化机会 → 可复制工作流”，再决定是否写公众号深度文。"
+      }
+    ],
     "用户吐槽/开发机会": [
       {
         "title": "Which email providers indie startups use, from the DNS records of 11,000 domains",
@@ -1381,7 +1600,7 @@
         "publishedAt": "2026-12-15T14:42:19Z",
         "rawSignal": 14.2,
         "id": "ac353f9040a0",
-        "score": 78,
+        "score": 77,
         "scoreBreakdown": {
           "signal": 17,
           "relevance": 16,
@@ -1461,6 +1680,46 @@
         }
       },
       {
+        "title": "吐槽一下我的工作流：我强迫我的前沿模型和本地模型一起工作",
+        "url": "https://news.ycombinator.com/item?id=50947925",
+        "source": "Buzzing HN Ask",
+        "summary": "Roast my workflow: I force my frontier models to work with local models (news.ycombinator.com) 15:06 ↑ 1 HN Points",
+        "publishedAt": "2026-12-18T07:11:51.071Z",
+        "rawSignal": 16,
+        "id": "9397aa560122",
+        "score": 72,
+        "scoreBreakdown": {
+          "signal": 19,
+          "relevance": 10,
+          "contentFit": 18,
+          "business": 15,
+          "recency": 10
+        },
+        "tags": [
+          "workflow",
+          "用户吐槽",
+          "开发机会"
+        ],
+        "angles": [
+          "用户吐槽 → 开发机会",
+          "AI 工具/工作流拆解",
+          "小红书卡片：痛点-工具-结果"
+        ],
+        "recommendation": "用户吐槽/开发机会",
+        "selectionReason": "入选原因：来源 Buzzing HN Ask 的信号强度 19/25；用户负反馈：吐槽；AI/工具关键词：workflow；热点场景：workflow。",
+        "nextAction": "建议：把这条负反馈当作开发机会处理，先追原帖评论确认高频痛点，再拆 MVP 替代方案：目标用户、现有 SaaS 不好用点、愿付费场景、可 1 周验证的最小功能。",
+        "opportunity": {
+          "type": "用户吐槽/开发机会",
+          "complaintHits": [
+            "吐槽"
+          ],
+          "contextHits": [
+            "workflow",
+            "工作流"
+          ]
+        }
+      },
+      {
         "title": "用ChatGPT编写氛围代码简直痛苦至极，但我居然完成了一个项目",
         "url": "https://old.reddit.com/r/SideProject/comments/1qxqphw/vibe_coding_with_chatgpt_is_painfully_hard_but_i/",
         "source": "Buzzing SideProject",
@@ -1504,24 +1763,24 @@
         }
       },
       {
-        "title": "我在自己的 AWS AI SRE 上测试了 40 种提示注入攻击，12 种奏效。随后我修复了问题。",
-        "url": "https://dev.to/aws-builders/i-tested-40-prompt-injection-attacks-on-my-aws-ai-sre-12-worked-then-i-fixed-it-1ojl",
-        "source": "Buzzing Dev.to",
-        "summary": "I Tested 40 Prompt Injection Attacks on My AWS AI SRE. 12 Worked. Then I Fixed It. (dev.to) 12-04",
-        "publishedAt": "2026-12-15T22:41:54.684Z",
+        "title": "开源的约 30 MB Go 语言替代方案，替代 OpenAI Skydive",
+        "url": "https://github.com/web-casa/divemakeup",
+        "source": "Buzzing HN Front",
+        "summary": "Open-source 30 MB Go alternative to OpenAI Skydive (github.com) 13:30 ↑ 10 HN Points",
+        "publishedAt": "2026-12-18T06:07:43.063Z",
         "rawSignal": 16,
-        "id": "862067767f7a",
-        "score": 65,
+        "id": "75dcf071e3ca",
+        "score": 67,
         "scoreBreakdown": {
           "signal": 19,
-          "relevance": 8,
-          "contentFit": 17,
+          "relevance": 12,
+          "contentFit": 14,
           "business": 12,
-          "recency": 9
+          "recency": 10
         },
         "tags": [
           "ai",
-          "prompt",
+          "openai",
           "用户吐槽",
           "开发机会"
         ],
@@ -1531,12 +1790,12 @@
           "小红书卡片：痛点-工具-结果"
         ],
         "recommendation": "用户吐槽/开发机会",
-        "selectionReason": "入选原因：来源 Buzzing Dev.to 的信号强度 19/25；用户负反馈：问题；AI/工具关键词：ai；内容适配关键词：prompt。",
+        "selectionReason": "入选原因：来源 Buzzing HN Front 的信号强度 19/25；用户负反馈：替代；AI/工具关键词：ai、openai。",
         "nextAction": "建议：把这条负反馈当作开发机会处理，先追原帖评论确认高频痛点，再拆 MVP 替代方案：目标用户、现有 SaaS 不好用点、愿付费场景、可 1 周验证的最小功能。",
         "opportunity": {
           "type": "用户吐槽/开发机会",
           "complaintHits": [
-            "问题"
+            "替代"
           ],
           "contextHits": [
             "ai"
@@ -1672,43 +1931,6 @@
         }
       },
       {
-        "title": "Show HN: Readwise 的更好开源替代品",
-        "url": "https://heycurio.app/",
-        "source": "Buzzing Show HN",
-        "summary": "A better open-source alternative of Readwise (heycurio.app) 07:00 ↑ 2 HN Points",
-        "publishedAt": "2026-12-17T23:11:41.429Z",
-        "rawSignal": 16,
-        "id": "e03581e4a941",
-        "score": 54,
-        "scoreBreakdown": {
-          "signal": 19,
-          "relevance": 4,
-          "contentFit": 9,
-          "business": 12,
-          "recency": 10
-        },
-        "tags": [
-          "用户吐槽",
-          "开发机会"
-        ],
-        "angles": [
-          "用户吐槽 → 开发机会",
-          "小红书卡片：痛点-工具-结果"
-        ],
-        "recommendation": "用户吐槽/开发机会",
-        "selectionReason": "入选原因：来源 Buzzing Show HN 的信号强度 19/25；用户负反馈：替代。",
-        "nextAction": "建议：把这条负反馈当作开发机会处理，先追原帖评论确认高频痛点，再拆 MVP 替代方案：目标用户、现有 SaaS 不好用点、愿付费场景、可 1 周验证的最小功能。",
-        "opportunity": {
-          "type": "用户吐槽/开发机会",
-          "complaintHits": [
-            "替代"
-          ],
-          "contextHits": [
-            "app"
-          ]
-        }
-      },
-      {
         "title": "我一年前就提出了这个问题，至今仍无人能回答：“我们实现了代码编写自动化。但谁来理解这个系统？”",
         "url": "https://dev.to/marcosomma/i-ask-this-question-1-year-ago-and-still-no-one-is-able-to-answer-it-we-automated-writing-code-4cgb",
         "source": "Buzzing Dev.to",
@@ -1716,13 +1938,13 @@
         "publishedAt": "2026-12-17T11:27:40.202Z",
         "rawSignal": 16,
         "id": "9d748d3fe4cc",
-        "score": 54,
+        "score": 53,
         "scoreBreakdown": {
           "signal": 19,
           "relevance": 4,
           "contentFit": 9,
           "business": 12,
-          "recency": 10
+          "recency": 9
         },
         "tags": [
           "用户吐槽",
@@ -1744,136 +1966,48 @@
             "自动化"
           ]
         }
-      }
-    ],
-    "公众号深度文 + SaaS 机会评估": [
-      {
-        "title": "huizhi-ai/AI-IAM ★450",
-        "url": "https://github.com/huizhi-ai/AI-IAM",
-        "source": "GitHub Trending Search",
-        "summary": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
-        "publishedAt": "2026-12-16T08:59:17Z",
-        "rawSignal": 31.233412335023683,
-        "id": "571c10a57c86",
-        "score": 75,
-        "scoreBreakdown": {
-          "signal": 25,
-          "relevance": 16,
-          "contentFit": 14,
-          "business": 11,
-          "recency": 9
-        },
-        "tags": [
-          "ai",
-          "agent",
-          "api",
-          "mcp"
-        ],
-        "angles": [
-          "AI 工具/工作流拆解",
-          "海外 SaaS 产品机会",
-          "MCP 生态应用清单",
-          "小红书卡片：痛点-工具-结果"
-        ],
-        "recommendation": "公众号深度文 + SaaS 机会评估",
-        "selectionReason": "入选原因：来源 GitHub Trending Search 的信号强度 25/25；AI/工具关键词：ai、agent；SaaS/商业关键词：api；热点场景：agent、mcp。",
-        "nextAction": "建议：先做 30 分钟资料核验，拆成“痛点 → 现有方案 → 商业化机会 → 可复制工作流”，再决定是否写公众号深度文。"
       },
       {
-        "title": "Gemini Decision 2 vs Gemini Decision 1: Same Price, Sharper Answers",
-        "url": "https://dev.to/gde/gemini-decision-2-vs-gemini-decision-1-same-price-sharper-answers-124j",
-        "source": "Dev.to",
-        "summary": "Gemini Decision 2 replaces Decision 1 on the Gemini Decisions API at the same price. Six benchmark runs per model on 48 labelled support tickets, a 1 to 100 question latency test, new confidence cutoffs, and an ADK agent switched over and tested in the terminal and the web UI.",
-        "publishedAt": "2026-12-16T22:04:09Z",
-        "rawSignal": 17.8,
-        "id": "2e6b263e1034",
-        "score": 74,
+        "title": "我开发了一个\"免登录\"的GIF转Lottie工具，以此摆脱对After Effects的依赖。刚获得首批付费客户，现需征询意见：当前功能是否存在缺失？",
+        "url": "https://old.reddit.com/r/SideProject/comments/1qxhxw6/i_built_a_nologin_gif_to_lottie_converter_to/",
+        "source": "Buzzing SideProject",
+        "summary": "I built a \"No-Login\" GIF to Lottie converter to escape After Effects. Just got my first paying customers and need advice on what''s missing. (old.reddit.com) 02-06 ↑ 3 Reddit Upvotes",
+        "publishedAt": "2026-02-06T18:56:51.980Z",
+        "rawSignal": 16,
+        "id": "79b14559b58a",
+        "score": 52,
         "scoreBreakdown": {
-          "signal": 18,
-          "relevance": 18,
-          "contentFit": 14,
-          "business": 15,
-          "recency": 9
+          "signal": 19,
+          "relevance": 8,
+          "contentFit": 9,
+          "business": 16,
+          "recency": 0
         },
         "tags": [
-          "agent",
-          "gemini",
-          "api",
-          "support"
+          "customer",
+          "用户吐槽",
+          "开发机会"
         ],
         "angles": [
-          "AI 工具/工作流拆解",
+          "用户吐槽 → 开发机会",
           "海外 SaaS 产品机会",
           "小红书卡片：痛点-工具-结果"
         ],
-        "recommendation": "公众号深度文 + SaaS 机会评估",
-        "selectionReason": "入选原因：来源 Dev.to 的信号强度 18/25；AI/工具关键词：agent、gemini；SaaS/商业关键词：api、support；热点场景：agent。",
-        "nextAction": "建议：先做 30 分钟资料核验，拆成“痛点 → 现有方案 → 商业化机会 → 可复制工作流”，再决定是否写公众号深度文。"
-      },
-      {
-        "title": "Jonnyhlkw/muse-xkit ★486",
-        "url": "https://github.com/Jonnyhlkw/muse-xkit",
-        "source": "GitHub Trending Search",
-        "summary": "Free, login-free X toolkit for AI agents: read posts & comments, search X in 5 languages, track trends & hot lists. No API key, no cookies — Python stdlib only.",
-        "publishedAt": "2026-12-10T06:37:54Z",
-        "rawSignal": 31.500231689717076,
-        "id": "cb69ec57af76",
-        "score": 72,
-        "scoreBreakdown": {
-          "signal": 25,
-          "relevance": 14,
-          "contentFit": 17,
-          "business": 11,
-          "recency": 5
-        },
-        "tags": [
-          "ai",
-          "agent",
-          "api",
-          "tool"
-        ],
-        "angles": [
-          "AI 工具/工作流拆解",
-          "海外 SaaS 产品机会",
-          "小红书卡片：痛点-工具-结果"
-        ],
-        "recommendation": "公众号深度文 + SaaS 机会评估",
-        "selectionReason": "入选原因：来源 GitHub Trending Search 的信号强度 25/25；AI/工具关键词：ai、agent；SaaS/商业关键词：api；内容适配关键词：tool。",
-        "nextAction": "建议：先做 30 分钟资料核验，拆成“痛点 → 现有方案 → 商业化机会 → 可复制工作流”，再决定是否写公众号深度文。"
+        "recommendation": "用户吐槽/开发机会",
+        "selectionReason": "入选原因：来源 Buzzing SideProject 的信号强度 19/25；用户负反馈：missing；SaaS/商业关键词：customer。",
+        "nextAction": "建议：把这条负反馈当作开发机会处理，先追原帖评论确认高频痛点，再拆 MVP 替代方案：目标用户、现有 SaaS 不好用点、愿付费场景、可 1 周验证的最小功能。",
+        "opportunity": {
+          "type": "用户吐槽/开发机会",
+          "complaintHits": [
+            "missing"
+          ],
+          "contextHits": [
+            "工具"
+          ]
+        }
       }
     ],
     "小红书工具卡 + 实测教程": [
-      {
-        "title": "Browser in the Agent API",
-        "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
-        "source": "Hacker News",
-        "summary": "Browser in the Agent API",
-        "publishedAt": "2026-12-15T15:13:59Z",
-        "rawSignal": 23.416666666666664,
-        "id": "09d7cfbf636a",
-        "score": 69,
-        "scoreBreakdown": {
-          "signal": 23,
-          "relevance": 12,
-          "contentFit": 14,
-          "business": 11,
-          "recency": 8
-        },
-        "tags": [
-          "agent",
-          "api",
-          "browser"
-        ],
-        "angles": [
-          "AI 工具/工作流拆解",
-          "海外 SaaS 产品机会",
-          "浏览器 Agent 场景",
-          "小红书卡片：痛点-工具-结果"
-        ],
-        "recommendation": "小红书工具卡 + 实测教程",
-        "selectionReason": "入选原因：来源 Hacker News 的信号强度 23/25；AI/工具关键词：agent；SaaS/商业关键词：api；热点场景：agent、browser。",
-        "nextAction": "建议：做一张小红书卡片，标题突出具体人群和结果；同时找 2-3 个同类工具做实测对比。"
-      },
       {
         "title": "mocasus/unprompted ★735",
         "url": "https://github.com/mocasus/unprompted",
@@ -1910,12 +2044,43 @@
         "nextAction": "建议：做一张小红书卡片，标题突出具体人群和结果；同时找 2-3 个同类工具做实测对比。"
       },
       {
-        "title": "DicSeek/gemlatch ★457",
+        "title": "Browser in the Agent API",
+        "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
+        "source": "Hacker News",
+        "summary": "Browser in the Agent API",
+        "publishedAt": "2026-12-15T15:13:59Z",
+        "rawSignal": 23.041666666666664,
+        "id": "09d7cfbf636a",
+        "score": 68,
+        "scoreBreakdown": {
+          "signal": 23,
+          "relevance": 12,
+          "contentFit": 14,
+          "business": 11,
+          "recency": 8
+        },
+        "tags": [
+          "agent",
+          "api",
+          "browser"
+        ],
+        "angles": [
+          "AI 工具/工作流拆解",
+          "海外 SaaS 产品机会",
+          "浏览器 Agent 场景",
+          "小红书卡片：痛点-工具-结果"
+        ],
+        "recommendation": "小红书工具卡 + 实测教程",
+        "selectionReason": "入选原因：来源 Hacker News 的信号强度 23/25；AI/工具关键词：agent；SaaS/商业关键词：api；热点场景：agent、browser。",
+        "nextAction": "建议：做一张小红书卡片，标题突出具体人群和结果；同时找 2-3 个同类工具做实测对比。"
+      },
+      {
+        "title": "DicSeek/gemlatch ★464",
         "url": "https://github.com/DicSeek/gemlatch",
         "source": "GitHub Trending Search",
         "summary": "Turn Gemini Web into a local Coding Agent or a 0-token-wait subagent for Claude Code, Cursor & Antigravity — Zero plugins, 100% official MCP, single Rust binary, any language, sandboxed patch & rollback | 把 Gemini 网页端变成你的本地 Coding Agent 与省额子代理",
         "publishedAt": "2026-11-30T11:27:43Z",
-        "rawSignal": 31.286923824030954,
+        "rawSignal": 31.339623623119632,
         "id": "4344476e63ed",
         "score": 68,
         "scoreBreakdown": {
@@ -1944,12 +2109,12 @@
         "nextAction": "建议：做一张小红书卡片，标题突出具体人群和结果；同时找 2-3 个同类工具做实测对比。"
       },
       {
-        "title": "bruceyan1028/discovery-one ★86",
+        "title": "bruceyan1028/discovery-one ★98",
         "url": "https://github.com/bruceyan1028/discovery-one",
         "source": "GitHub Trending Search",
         "summary": "面向 AI 从业者的多平台资讯聚合与行业情报平台。汇聚国内外新闻、论文、开源项目、社交动态、视频与播客，通过 AI 分析生成日报与周报，结合模型、产品与资本市场数据看板，持续追踪机构、人物和技术动向。支持自定义信源、飞书推送与 MCP/API 接入。 AI news aggregator & industry intelligence platform with daily/weekly briefings, dashboards, and entity tracking. Custom sources · Feishu · MCP/API.",
         "publishedAt": "2026-11-30T07:04:37Z",
-        "rawSignal": 25.516154020948946,
+        "rawSignal": 25.965081556780397,
         "id": "b61d255370d7",
         "score": 68,
         "scoreBreakdown": {
@@ -2008,20 +2173,51 @@
         "nextAction": "建议：做一张小红书卡片，标题突出具体人群和结果；同时找 2-3 个同类工具做实测对比。"
       },
       {
-        "title": "51bodila/awesome-chatgpt-trading ★1164",
+        "title": "xiaoguo123456/qc-meteo ★141",
+        "url": "https://github.com/xiaoguo123456/qc-meteo",
+        "source": "GitHub Trending Search",
+        "summary": "免费中国城市天气(3577城)、全国中央气象台实时预警、ECMWF/GFS/GRAPES数值预报与ERA5历史API · 零依赖CLI(qc-meteo) / AI Skill / Remote MCP Server",
+        "publishedAt": "2026-12-14T13:09:45Z",
+        "rawSignal": 27.21830675506445,
+        "id": "d05e5ba0b131",
+        "score": 67,
+        "scoreBreakdown": {
+          "signal": 25,
+          "relevance": 10,
+          "contentFit": 14,
+          "business": 11,
+          "recency": 7
+        },
+        "tags": [
+          "ai",
+          "api",
+          "mcp"
+        ],
+        "angles": [
+          "AI 工具/工作流拆解",
+          "海外 SaaS 产品机会",
+          "MCP 生态应用清单",
+          "小红书卡片：痛点-工具-结果"
+        ],
+        "recommendation": "小红书工具卡 + 实测教程",
+        "selectionReason": "入选原因：来源 GitHub Trending Search 的信号强度 25/25；AI/工具关键词：ai；SaaS/商业关键词：api；热点场景：mcp。",
+        "nextAction": "建议：做一张小红书卡片，标题突出具体人群和结果；同时找 2-3 个同类工具做实测对比。"
+      },
+      {
+        "title": "51bodila/awesome-chatgpt-trading ★1169",
         "url": "https://github.com/51bodila/awesome-chatgpt-trading",
         "source": "GitHub Trending Search",
         "summary": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.",
         "publishedAt": "2026-12-11T21:31:11Z",
-        "rawSignal": 34.5306074028963,
+        "rawSignal": 34.5454868939693,
         "id": "c67584a4b24b",
-        "score": 67,
+        "score": 66,
         "scoreBreakdown": {
           "signal": 25,
           "relevance": 18,
           "contentFit": 14,
           "business": 4,
-          "recency": 6
+          "recency": 5
         },
         "tags": [
           "ai",
@@ -2035,36 +2231,6 @@
         ],
         "recommendation": "小红书工具卡 + 实测教程",
         "selectionReason": "入选原因：来源 GitHub Trending Search 的信号强度 25/25；AI/工具关键词：ai、agent、gpt；热点场景：agent。",
-        "nextAction": "建议：做一张小红书卡片，标题突出具体人群和结果；同时找 2-3 个同类工具做实测对比。"
-      },
-      {
-        "title": "Retell Removed an Endpoint in July. My App Told Every Agency Their API Key Was Invalid.",
-        "url": "https://dev.to/nabeelbaghoor/retell-removed-an-endpoint-in-july-my-app-told-every-agency-their-api-key-was-invalid-3cgi",
-        "source": "Dev.to",
-        "summary": "VoiceDash, the white-label client portal I build for voice AI agencies, has an \"Import from Retell\"...",
-        "publishedAt": "2026-12-11T21:37:14Z",
-        "rawSignal": 21,
-        "id": "4dc6c41087e2",
-        "score": 66,
-        "scoreBreakdown": {
-          "signal": 21,
-          "relevance": 14,
-          "contentFit": 14,
-          "business": 11,
-          "recency": 6
-        },
-        "tags": [
-          "ai",
-          "voice",
-          "api"
-        ],
-        "angles": [
-          "AI 工具/工作流拆解",
-          "海外 SaaS 产品机会",
-          "小红书卡片：痛点-工具-结果"
-        ],
-        "recommendation": "小红书工具卡 + 实测教程",
-        "selectionReason": "入选原因：来源 Dev.to 的信号强度 21/25；AI/工具关键词：ai、voice；SaaS/商业关键词：api；热点场景：voice。",
         "nextAction": "建议：做一张小红书卡片，标题突出具体人群和结果；同时找 2-3 个同类工具做实测对比。"
       },
       {
@@ -2100,12 +2266,44 @@
         "nextAction": "建议：做一张小红书卡片，标题突出具体人群和结果；同时找 2-3 个同类工具做实测对比。"
       },
       {
-        "title": "xsser/agx ★739",
+        "title": "Retell Removed an Endpoint in July. My App Told Every Agency Their API Key Was Invalid.",
+        "url": "https://dev.to/nabeelbaghoor/retell-removed-an-endpoint-in-july-my-app-told-every-agency-their-api-key-was-invalid-3cgi",
+        "source": "Dev.to",
+        "summary": "VoiceDash, the white-label client portal I build for voice AI agencies, has an \"Import from Retell\"...",
+        "publishedAt": "2026-12-11T21:37:14Z",
+        "rawSignal": 21,
+        "id": "4dc6c41087e2",
+        "score": 65,
+        "scoreBreakdown": {
+          "signal": 21,
+          "relevance": 14,
+          "contentFit": 14,
+          "business": 11,
+          "recency": 5
+        },
+        "tags": [
+          "ai",
+          "voice",
+          "api"
+        ],
+        "angles": [
+          "AI 工具/工作流拆解",
+          "海外 SaaS 产品机会",
+          "小红书卡片：痛点-工具-结果"
+        ],
+        "recommendation": "小红书工具卡 + 实测教程",
+        "selectionReason": "入选原因：来源 Dev.to 的信号强度 21/25；AI/工具关键词：ai、voice；SaaS/商业关键词：api；热点场景：voice。",
+        "nextAction": "建议：做一张小红书卡片，标题突出具体人群和结果；同时找 2-3 个同类工具做实测对比。"
+      }
+    ],
+    "快讯/素材池追踪": [
+      {
+        "title": "xsser/agx ★747",
         "url": "https://github.com/xsser/agx",
         "source": "GitHub Trending Search",
         "summary": "2x your Antigravity & Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex AI SDK & Terminal TUI.",
         "publishedAt": "2026-12-12T09:11:12Z",
-        "rawSignal": 32.95385375784781,
+        "rawSignal": 32.991212782915696,
         "id": "ee508c9c3b9c",
         "score": 65,
         "scoreBreakdown": {
@@ -2126,50 +2324,17 @@
           "MCP 生态应用清单",
           "小红书卡片：痛点-工具-结果"
         ],
-        "recommendation": "小红书工具卡 + 实测教程",
-        "selectionReason": "入选原因：来源 GitHub Trending Search 的信号强度 25/25；AI/工具关键词：ai、agent、gemini；热点场景：agent、mcp。",
-        "nextAction": "建议：做一张小红书卡片，标题突出具体人群和结果；同时找 2-3 个同类工具做实测对比。"
-      }
-    ],
-    "快讯/素材池追踪": [
-      {
-        "title": "PostHog/tastelab ★467",
-        "url": "https://github.com/PostHog/tastelab",
-        "source": "GitHub Trending Search",
-        "summary": "Interactive design, motion, and UI copy calibration server for humans and AI coding agents",
-        "publishedAt": "2026-12-09T00:20:38Z",
-        "rawSignal": 31.361966824592994,
-        "id": "29ebedade28e",
-        "score": 65,
-        "scoreBreakdown": {
-          "signal": 25,
-          "relevance": 18,
-          "contentFit": 14,
-          "business": 4,
-          "recency": 4
-        },
-        "tags": [
-          "ai",
-          "agent",
-          "coding",
-          "design"
-        ],
-        "angles": [
-          "AI 工具/工作流拆解",
-          "AI 编程提效实测",
-          "小红书卡片：痛点-工具-结果"
-        ],
         "recommendation": "快讯/素材池追踪",
-        "selectionReason": "入选原因：来源 GitHub Trending Search 的信号强度 25/25；AI/工具关键词：ai、agent、coding；热点场景：agent、coding、design。",
+        "selectionReason": "入选原因：来源 GitHub Trending Search 的信号强度 25/25；AI/工具关键词：ai、agent、gemini；热点场景：agent、mcp。",
         "nextAction": "建议：先放入素材池追踪 24-48 小时，观察是否有二次传播、竞品跟进或用户评论痛点。"
       },
       {
-        "title": "melih-unsal/nightskill ★38",
+        "title": "melih-unsal/nightskill ★39",
         "url": "https://github.com/melih-unsal/nightskill",
         "source": "GitHub Trending Search",
         "summary": "Open-source agent that learns any desktop or web app overnight. It explores the app through accessibility APIs with a vision fallback, then writes SKILL.md files and MCP servers your agents can use.",
         "publishedAt": "2026-12-10T21:18:06Z",
-        "rawSignal": 22.728516856211993,
+        "rawSignal": 22.8164799306237,
         "id": "00165eb70ccd",
         "score": 65,
         "scoreBreakdown": {
@@ -2195,12 +2360,12 @@
         "nextAction": "建议：先放入素材池追踪 24-48 小时，观察是否有二次传播、竞品跟进或用户评论痛点。"
       },
       {
-        "title": "mikutyan4/P-Accept ★1297",
+        "title": "mikutyan4/P-Accept ★1339",
         "url": "https://github.com/mikutyan4/P-Accept",
         "source": "GitHub Trending Search",
         "summary": "Calibrated paper acceptance probability & positioning for top AI conferences (ICLR, NeurIPS, ICML) with zero-shot transfer to architecture venues — blind peer-anchored ranking, local Web GUI, and Codex/Claude/Gemini Agent Skill.",
         "publishedAt": "2026-12-08T08:20:41Z",
-        "rawSignal": 34.9061975397148,
+        "rawSignal": 35,
         "id": "6e3b7926ad2f",
         "score": 64,
         "scoreBreakdown": {
@@ -2225,43 +2390,43 @@
         "nextAction": "建议：先放入素材池追踪 24-48 小时，观察是否有二次传播、竞品跟进或用户评论痛点。"
       },
       {
-        "title": "JamesZhaoY/jinghong ★101",
-        "url": "https://github.com/JamesZhaoY/jinghong",
+        "title": "PostHog/tastelab ★478",
+        "url": "https://github.com/PostHog/tastelab",
         "source": "GitHub Trending Search",
-        "summary": "翩若惊鸿，落地无声 · Air-gapped Docker AI workbench for stealth browser automation & reverse engineering (Camoufox + REA + Multi-Protocol Proxy Pool + Built-in Dual Mailbox + Multi-Protocol Streaming LLM)",
-        "publishedAt": "2026-12-10T09:53:18Z",
-        "rawSignal": 26.06880137409534,
-        "id": "0b5239312dae",
+        "summary": "Interactive design, motion, and UI copy calibration server for humans and AI coding agents",
+        "publishedAt": "2026-12-09T00:20:38Z",
+        "rawSignal": 31.442684107316506,
+        "id": "29ebedade28e",
         "score": 64,
         "scoreBreakdown": {
           "signal": 25,
-          "relevance": 16,
+          "relevance": 18,
           "contentFit": 14,
           "business": 4,
-          "recency": 5
+          "recency": 3
         },
         "tags": [
           "ai",
-          "llm",
-          "automation",
-          "browser"
+          "agent",
+          "coding",
+          "design"
         ],
         "angles": [
           "AI 工具/工作流拆解",
-          "浏览器 Agent 场景",
+          "AI 编程提效实测",
           "小红书卡片：痛点-工具-结果"
         ],
         "recommendation": "快讯/素材池追踪",
-        "selectionReason": "入选原因：来源 GitHub Trending Search 的信号强度 25/25；AI/工具关键词：ai、llm、automation；热点场景：automation、browser。",
+        "selectionReason": "入选原因：来源 GitHub Trending Search 的信号强度 25/25；AI/工具关键词：ai、agent、coding；热点场景：agent、coding、design。",
         "nextAction": "建议：先放入素材池追踪 24-48 小时，观察是否有二次传播、竞品跟进或用户评论痛点。"
       },
       {
-        "title": "agnogad/ohmyrust ★564",
+        "title": "agnogad/ohmyrust ★566",
         "url": "https://github.com/agnogad/ohmyrust",
         "source": "GitHub Trending Search",
         "summary": "AI coding agent skill & zero-dep CLI toolkit for Rust build caching, fast iteration, strict Clippy lints, GPU GUI (rune), and verified porting.",
         "publishedAt": "2026-12-05T20:30:32Z",
-        "rawSignal": 32.01638758255551,
+        "rawSignal": 32.02866447114325,
         "id": "33412a1a55d2",
         "score": 63,
         "scoreBreakdown": {
@@ -2287,12 +2452,43 @@
         "nextAction": "建议：先放入素材池追踪 24-48 小时，观察是否有二次传播、竞品跟进或用户评论痛点。"
       },
       {
-        "title": "AmajinXLab/gemini-pc-agent ★378",
+        "title": "JamesZhaoY/jinghong ★103",
+        "url": "https://github.com/JamesZhaoY/jinghong",
+        "source": "GitHub Trending Search",
+        "summary": "翩若惊鸿，落地无声 · Air-gapped Docker AI workbench for stealth browser automation & reverse engineering (Camoufox + REA + Multi-Protocol Proxy Pool + Built-in Dual Mailbox + Multi-Protocol Streaming LLM)",
+        "publishedAt": "2026-12-10T09:53:18Z",
+        "rawSignal": 26.136266714390242,
+        "id": "0b5239312dae",
+        "score": 63,
+        "scoreBreakdown": {
+          "signal": 25,
+          "relevance": 16,
+          "contentFit": 14,
+          "business": 4,
+          "recency": 4
+        },
+        "tags": [
+          "ai",
+          "llm",
+          "automation",
+          "browser"
+        ],
+        "angles": [
+          "AI 工具/工作流拆解",
+          "浏览器 Agent 场景",
+          "小红书卡片：痛点-工具-结果"
+        ],
+        "recommendation": "快讯/素材池追踪",
+        "selectionReason": "入选原因：来源 GitHub Trending Search 的信号强度 25/25；AI/工具关键词：ai、llm、automation；热点场景：automation、browser。",
+        "nextAction": "建议：先放入素材池追踪 24-48 小时，观察是否有二次传播、竞品跟进或用户评论痛点。"
+      },
+      {
+        "title": "AmajinXLab/gemini-pc-agent ★382",
         "url": "https://github.com/AmajinXLab/gemini-pc-agent",
         "source": "GitHub Trending Search",
         "summary": "MCP server + Local Admin Dashboard to let Gemini Web safely control a Windows - Linux PC",
         "publishedAt": "2026-12-02T16:25:23Z",
-        "rawSignal": 30.629113679744577,
+        "rawSignal": 30.665590191748983,
         "id": "c77203457151",
         "score": 63,
         "scoreBreakdown": {
@@ -2319,12 +2515,12 @@
         "nextAction": "建议：先放入素材池追踪 24-48 小时，观察是否有二次传播、竞品跟进或用户评论痛点。"
       },
       {
-        "title": "kasonye/browser-pilot ★165",
+        "title": "kasonye/browser-pilot ★166",
         "url": "https://github.com/kasonye/browser-pilot",
         "source": "GitHub Trending Search",
         "summary": "Ultra-fast, high-accuracy native CDP interactive browser QA engine & MCP server for AI coding agents.",
         "publishedAt": "2026-12-02T08:55:44Z",
-        "rawSignal": 27.76086470432044,
+        "rawSignal": 27.781731769180666,
         "id": "fdda617aedcb",
         "score": 63,
         "scoreBreakdown": {
@@ -2352,43 +2548,12 @@
         "nextAction": "建议：先放入素材池追踪 24-48 小时，观察是否有二次传播、竞品跟进或用户评论痛点。"
       },
       {
-        "title": "I Just Wanted a Browser Translator That Felt Right ☕",
-        "url": "https://dev.to/thethirdcup/i-just-wanted-a-browser-translator-that-felt-right-4dki",
-        "source": "Dev.to",
-        "summary": "An AI did most of the coding. I brought the ideas, tried each version, and kept asking for one more...",
-        "publishedAt": "2026-12-14T11:19:51Z",
-        "rawSignal": 28,
-        "id": "c0864afd3bca",
-        "score": 63,
-        "scoreBreakdown": {
-          "signal": 25,
-          "relevance": 12,
-          "contentFit": 14,
-          "business": 4,
-          "recency": 8
-        },
-        "tags": [
-          "ai",
-          "coding",
-          "browser"
-        ],
-        "angles": [
-          "AI 工具/工作流拆解",
-          "AI 编程提效实测",
-          "浏览器 Agent 场景",
-          "小红书卡片：痛点-工具-结果"
-        ],
-        "recommendation": "快讯/素材池追踪",
-        "selectionReason": "入选原因：来源 Dev.to 的信号强度 25/25；AI/工具关键词：ai、coding；热点场景：browser、coding。",
-        "nextAction": "建议：先放入素材池追踪 24-48 小时，观察是否有二次传播、竞品跟进或用户评论痛点。"
-      },
-      {
-        "title": "danielarum740-lab/coregold-usdt-vcc-astronomer-astro-llm-gateway-airflow-automation-budget-guide ★57",
+        "title": "danielarum740-lab/coregold-usdt-vcc-astronomer-astro-llm-gateway-airflow-automation-budget-guide ★59",
         "url": "https://github.com/danielarum740-lab/coregold-usdt-vcc-astronomer-astro-llm-gateway-airflow-automation-budget-guide",
         "source": "GitHub Trending Search",
         "summary": "数据调度平台 Astronomer 正式为旗下 Astro 平台上线 AI 工作流能力与统一管理成本的 Astro LLM Gateway——深度拆解数据工程师与自动化开发者在跑定时 ETL、AI 数据清洗流时，怎么用 CoreGold 虚拟卡 做好清算层预算封顶。",
         "publishedAt": "2026-12-12T07:13:09Z",
-        "rawSignal": 24.1074239485035,
+        "rawSignal": 24.22521000306915,
         "id": "8025316c7dbc",
         "score": 62,
         "scoreBreakdown": {
@@ -2412,12 +2577,12 @@
         "nextAction": "建议：先放入素材池追踪 24-48 小时，观察是否有二次传播、竞品跟进或用户评论痛点。"
       },
       {
-        "title": "LambdaTest/embody ★109",
+        "title": "LambdaTest/embody ★111",
         "url": "https://github.com/LambdaTest/embody",
         "source": "GitHub Trending Search",
         "summary": "TestMu Embody Agent Cloud: an agent sandbox that gives AI agents real Macs with the iOS Simulator, Linux machines, Android emulators, and real iPhones and Android phones, through one MCP server.",
         "publishedAt": "2026-12-14T10:20:03Z",
-        "rawSignal": 26.3311414812658,
+        "rawSignal": 26.393744181361452,
         "id": "512c5cec1022",
         "score": 62,
         "scoreBreakdown": {
@@ -2442,12 +2607,43 @@
         "nextAction": "建议：先放入素材池追踪 24-48 小时，观察是否有二次传播、竞品跟进或用户评论痛点。"
       },
       {
-        "title": "clipy-recorder/video-to-markdown ★461",
+        "title": "I Just Wanted a Browser Translator That Felt Right ☕",
+        "url": "https://dev.to/thethirdcup/i-just-wanted-a-browser-translator-that-felt-right-4dki",
+        "source": "Dev.to",
+        "summary": "An AI did most of the coding. I brought the ideas, tried each version, and kept asking for one more...",
+        "publishedAt": "2026-12-14T11:19:51Z",
+        "rawSignal": 28,
+        "id": "c0864afd3bca",
+        "score": 62,
+        "scoreBreakdown": {
+          "signal": 25,
+          "relevance": 12,
+          "contentFit": 14,
+          "business": 4,
+          "recency": 7
+        },
+        "tags": [
+          "ai",
+          "coding",
+          "browser"
+        ],
+        "angles": [
+          "AI 工具/工作流拆解",
+          "AI 编程提效实测",
+          "浏览器 Agent 场景",
+          "小红书卡片：痛点-工具-结果"
+        ],
+        "recommendation": "快讯/素材池追踪",
+        "selectionReason": "入选原因：来源 Dev.to 的信号强度 25/25；AI/工具关键词：ai、coding；热点场景：browser、coding。",
+        "nextAction": "建议：先放入素材池追踪 24-48 小时，观察是否有二次传播、竞品跟进或用户评论痛点。"
+      },
+      {
+        "title": "clipy-recorder/video-to-markdown ★473",
         "url": "https://github.com/clipy-recorder/video-to-markdown",
         "source": "GitHub Trending Search",
         "summary": "Convert any video to Markdown for AI agents: YouTube, Loom or MP4 to a timestamped transcript, key moments and screenshots. Open source, no account. Powered by Clipy.",
         "publishedAt": "2026-12-06T09:09:07Z",
-        "rawSignal": 31.317135804449006,
+        "rawSignal": 31.406226733392682,
         "id": "3462c9f267f7",
         "score": 61,
         "scoreBreakdown": {
@@ -2468,37 +2664,6 @@
         ],
         "recommendation": "快讯/素材池追踪",
         "selectionReason": "入选原因：来源 GitHub Trending Search 的信号强度 25/25；AI/工具关键词：ai、agent、video；热点场景：agent、video。",
-        "nextAction": "建议：先放入素材池追踪 24-48 小时，观察是否有二次传播、竞品跟进或用户评论痛点。"
-      },
-      {
-        "title": "daugf2527/maiyulao-cad ★406",
-        "url": "https://github.com/daugf2527/maiyulao-cad",
-        "source": "GitHub Trending Search",
-        "summary": "Draw, edit, inspect and measure DWG/DXF | 卖鱼佬看图王 · AI 绘图、改图、算量与审图。Pure Rust MCP server & CLI for Claude Code, Cursor, Codex and Gemini. No AutoCAD or ODA required. BOM, dimensions, vector PDF, diff, GIS tiles | QQ群 450053762",
-        "publishedAt": "2026-12-09T00:13:59Z",
-        "rawSignal": 30.87675527380176,
-        "id": "414df9632828",
-        "score": 61,
-        "scoreBreakdown": {
-          "signal": 25,
-          "relevance": 14,
-          "contentFit": 14,
-          "business": 4,
-          "recency": 4
-        },
-        "tags": [
-          "ai",
-          "claude",
-          "gemini",
-          "mcp"
-        ],
-        "angles": [
-          "AI 工具/工作流拆解",
-          "MCP 生态应用清单",
-          "小红书卡片：痛点-工具-结果"
-        ],
-        "recommendation": "快讯/素材池追踪",
-        "selectionReason": "入选原因：来源 GitHub Trending Search 的信号强度 25/25；AI/工具关键词：ai、claude、gemini；热点场景：mcp。",
         "nextAction": "建议：先放入素材池追踪 24-48 小时，观察是否有二次传播、竞品跟进或用户评论痛点。"
       },
       {
@@ -2534,6 +2699,37 @@
         "nextAction": "建议：先放入素材池追踪 24-48 小时，观察是否有二次传播、竞品跟进或用户评论痛点。"
       },
       {
+        "title": "Why AI agents cost so much to run in a SaaS, and how to budget for them",
+        "url": "https://dev.to/mrrizwanali/why-ai-agents-cost-so-much-to-run-in-a-saas-and-how-to-budget-for-them-431g",
+        "source": "Dev.to",
+        "summary": "AI agents now use more tokens than people do, by a wide margin. OpenRouter's 2026 data shows that API...",
+        "publishedAt": "2026-12-12T22:13:11Z",
+        "rawSignal": 8,
+        "id": "8978cbc74625",
+        "score": 61,
+        "scoreBreakdown": {
+          "signal": 8,
+          "relevance": 18,
+          "contentFit": 14,
+          "business": 15,
+          "recency": 6
+        },
+        "tags": [
+          "ai",
+          "agent",
+          "saas",
+          "api"
+        ],
+        "angles": [
+          "AI 工具/工作流拆解",
+          "海外 SaaS 产品机会",
+          "小红书卡片：痛点-工具-结果"
+        ],
+        "recommendation": "快讯/素材池追踪",
+        "selectionReason": "入选原因：来源 Dev.to 的信号强度 8/25；AI/工具关键词：ai、agent；SaaS/商业关键词：saas、api；热点场景：agent。",
+        "nextAction": "建议：先放入素材池追踪 24-48 小时，观察是否有二次传播、竞品跟进或用户评论痛点。"
+      },
+      {
         "title": "Paradev Cloud - 在云端工作空间中运行你的编程智能体",
         "url": "https://www.producthunt.com/r/E7JQDHGL5TAWIW",
         "source": "Buzzing Product Hunt",
@@ -2565,12 +2761,12 @@
         "nextAction": "建议：先放入素材池追踪 24-48 小时，观察是否有二次传播、竞品跟进或用户评论痛点。"
       },
       {
-        "title": "crispens/fanqiecli ★373",
+        "title": "crispens/fanqiecli ★427",
         "url": "https://github.com/crispens/fanqiecli",
         "source": "GitHub Trending Search",
         "summary": "🍅 番茄小说下载器 & 免费在线阅读器 · 单文件 CLI 与 AI Agent Skill | Fanqie Novel Downloader",
         "publishedAt": "2026-12-13T13:25:49Z",
-        "rawSignal": 30.582972817603842,
+        "rawSignal": 31.051550152105378,
         "id": "423b3f6112d4",
         "score": 60,
         "scoreBreakdown": {
@@ -2624,42 +2820,12 @@
         "nextAction": "建议：先放入素材池追踪 24-48 小时，观察是否有二次传播、竞品跟进或用户评论痛点。"
       },
       {
-        "title": "Gleap 2 - 将用户支持工单转化为已合并代码的 AI 智能体",
-        "url": "https://www.producthunt.com/r/535X7VJ3EF67GX",
-        "source": "Buzzing Product Hunt",
-        "summary": "AI agents that turn user support tickets into merged code (www.producthunt.com) 12-16 ↑ 169 PH Upvotes",
-        "publishedAt": "2026-12-17T08:15:37.661Z",
-        "rawSignal": 13,
-        "id": "edd78798a233",
-        "score": 59,
-        "scoreBreakdown": {
-          "signal": 13,
-          "relevance": 14,
-          "contentFit": 14,
-          "business": 8,
-          "recency": 10
-        },
-        "tags": [
-          "ai",
-          "agent",
-          "support"
-        ],
-        "angles": [
-          "AI 工具/工作流拆解",
-          "海外 SaaS 产品机会",
-          "小红书卡片：痛点-工具-结果"
-        ],
-        "recommendation": "快讯/素材池追踪",
-        "selectionReason": "入选原因：来源 Buzzing Product Hunt 的信号强度 13/25；AI/工具关键词：ai、agent；SaaS/商业关键词：support；热点场景：agent。",
-        "nextAction": "建议：先放入素材池追踪 24-48 小时，观察是否有二次传播、竞品跟进或用户评论痛点。"
-      },
-      {
-        "title": "HyunSeob/droidpod ★525",
+        "title": "HyunSeob/droidpod ★548",
         "url": "https://github.com/HyunSeob/droidpod",
         "source": "GitHub Trending Search",
         "summary": "Give your AI agent a real phone. Turn a spare Android into a remote MCP server — one APK, no PC, no root.",
         "publishedAt": "2026-12-10T03:10:12Z",
-        "rawSignal": 31.767885953229914,
+        "rawSignal": 31.916578755600735,
         "id": "fa8ced3cde6f",
         "score": 59,
         "scoreBreakdown": {
@@ -2684,30 +2850,31 @@
         "nextAction": "建议：先放入素材池追踪 24-48 小时，观察是否有二次传播、竞品跟进或用户评论痛点。"
       },
       {
-        "title": "Debugging the On-Call Agent: How Sentry Agent Tracing Caught a 99% Token Explosion and Silent Retry Loop",
-        "url": "https://dev.to/robinamirbahar/debugging-the-on-call-agent-how-sentry-agent-tracing-caught-a-99-token-explosion-and-silent-retry-1ig7",
+        "title": "Does a Second Gemini Agent Improve Travel Disruption Triage?",
+        "url": "https://dev.to/gde/does-a-second-gemini-agent-improve-travel-disruption-triage-72e",
         "source": "Dev.to",
-        "summary": "This is a submission for the Sentry Agent Tracing Challenge What I Built IncidentLens...",
-        "publishedAt": "2026-12-17T07:47:07Z",
-        "rawSignal": 28,
-        "id": "80b1fd37a749",
+        "summary": "A 45-minute delay should trigger an alert in my synthetic travel policy. A 44-minute delay should...",
+        "publishedAt": "2026-12-17T14:55:00Z",
+        "rawSignal": 22,
+        "id": "449f09be36f5",
         "score": 59,
         "scoreBreakdown": {
-          "signal": 25,
-          "relevance": 6,
+          "signal": 22,
+          "relevance": 10,
           "contentFit": 14,
           "business": 4,
-          "recency": 10
+          "recency": 9
         },
         "tags": [
-          "agent"
+          "agent",
+          "gemini"
         ],
         "angles": [
           "AI 工具/工作流拆解",
           "小红书卡片：痛点-工具-结果"
         ],
         "recommendation": "快讯/素材池追踪",
-        "selectionReason": "入选原因：来源 Dev.to 的信号强度 25/25；AI/工具关键词：agent；热点场景：agent。",
+        "selectionReason": "入选原因：来源 Dev.to 的信号强度 22/25；AI/工具关键词：agent、gemini；热点场景：agent。",
         "nextAction": "建议：先放入素材池追踪 24-48 小时，观察是否有二次传播、竞品跟进或用户评论痛点。"
       },
       {
@@ -2739,119 +2906,33 @@
         "nextAction": "建议：先放入素材池追踪 24-48 小时，观察是否有二次传播、竞品跟进或用户评论痛点。"
       },
       {
-        "title": "future-agi/omega ★1834",
-        "url": "https://github.com/future-agi/omega",
-        "source": "GitHub Trending Search",
-        "summary": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
-        "publishedAt": "2026-12-10T07:24:56Z",
-        "rawSignal": 35,
-        "id": "d8ce408c4034",
+        "title": "Gleap 2 - 将用户支持工单转化为已合并代码的 AI 智能体",
+        "url": "https://www.producthunt.com/r/535X7VJ3EF67GX",
+        "source": "Buzzing Product Hunt",
+        "summary": "AI agents that turn user support tickets into merged code (www.producthunt.com) 12-16 ↑ 169 PH Upvotes",
+        "publishedAt": "2026-12-17T08:15:37.661Z",
+        "rawSignal": 13,
+        "id": "edd78798a233",
         "score": 58,
         "scoreBreakdown": {
-          "signal": 25,
-          "relevance": 10,
+          "signal": 13,
+          "relevance": 14,
           "contentFit": 14,
-          "business": 4,
-          "recency": 5
+          "business": 8,
+          "recency": 9
         },
         "tags": [
           "ai",
-          "agent"
-        ],
-        "angles": [
-          "AI 工具/工作流拆解",
-          "小红书卡片：痛点-工具-结果"
-        ],
-        "recommendation": "快讯/素材池追踪",
-        "selectionReason": "入选原因：来源 GitHub Trending Search 的信号强度 25/25；AI/工具关键词：ai、agent；热点场景：agent。",
-        "nextAction": "建议：先放入素材池追踪 24-48 小时，观察是否有二次传播、竞品跟进或用户评论痛点。"
-      },
-      {
-        "title": "kevinke1203/a-share-mcp ★128",
-        "url": "https://github.com/kevinke1203/a-share-mcp",
-        "source": "GitHub Trending Search",
-        "summary": "🔥 A股 & 美股跨市场盯盘 MCP Server / AI Skill — 支持连板天梯、游资龙虎榜、板块主力资金、期货金价、美股产业映射A股题材与产业链拆解 | Claude Code / Cursor / OpenClaw 炒股复盘插件 (Powered by 马上雷达)",
-        "publishedAt": "2026-12-10T09:46:09Z",
-        "rawSignal": 26.88471768239399,
-        "id": "1b4001e895f2",
-        "score": 58,
-        "scoreBreakdown": {
-          "signal": 25,
-          "relevance": 10,
-          "contentFit": 14,
-          "business": 4,
-          "recency": 5
-        },
-        "tags": [
-          "ai",
-          "claude",
-          "mcp"
-        ],
-        "angles": [
-          "AI 工具/工作流拆解",
-          "MCP 生态应用清单",
-          "小红书卡片：痛点-工具-结果"
-        ],
-        "recommendation": "快讯/素材池追踪",
-        "selectionReason": "入选原因：来源 GitHub Trending Search 的信号强度 25/25；AI/工具关键词：ai、claude；热点场景：mcp。",
-        "nextAction": "建议：先放入素材池追踪 24-48 小时，观察是否有二次传播、竞品跟进或用户评论痛点。"
-      },
-      {
-        "title": "blsssdsavip/ai-trading-desk ★124",
-        "url": "https://github.com/blsssdsavip/ai-trading-desk",
-        "source": "GitHub Trending Search",
-        "summary": "A full AI trading desk on any model, in one repo: Grok Bots, open-source bots, MCP servers, skills, desk prompts and risk checklists.",
-        "publishedAt": "2026-12-11T16:41:29Z",
-        "rawSignal": 26.77528010406445,
-        "id": "d409900e09d7",
-        "score": 58,
-        "scoreBreakdown": {
-          "signal": 25,
-          "relevance": 6,
-          "contentFit": 17,
-          "business": 4,
-          "recency": 6
-        },
-        "tags": [
-          "ai",
-          "prompt",
-          "mcp"
-        ],
-        "angles": [
-          "AI 工具/工作流拆解",
-          "MCP 生态应用清单",
-          "小红书卡片：痛点-工具-结果"
-        ],
-        "recommendation": "快讯/素材池追踪",
-        "selectionReason": "入选原因：来源 GitHub Trending Search 的信号强度 25/25；AI/工具关键词：ai；内容适配关键词：prompt；热点场景：mcp。",
-        "nextAction": "建议：先放入素材池追踪 24-48 小时，观察是否有二次传播、竞品跟进或用户评论痛点。"
-      },
-      {
-        "title": "Does a Second Gemini Agent Improve Travel Disruption Triage?",
-        "url": "https://dev.to/gde/does-a-second-gemini-agent-improve-travel-disruption-triage-72e",
-        "source": "Dev.to",
-        "summary": "A 45-minute delay should trigger an alert in my synthetic travel policy. A 44-minute delay should...",
-        "publishedAt": "2026-12-17T14:55:00Z",
-        "rawSignal": 20.2,
-        "id": "449f09be36f5",
-        "score": 58,
-        "scoreBreakdown": {
-          "signal": 20,
-          "relevance": 10,
-          "contentFit": 14,
-          "business": 4,
-          "recency": 10
-        },
-        "tags": [
           "agent",
-          "gemini"
+          "support"
         ],
         "angles": [
           "AI 工具/工作流拆解",
+          "海外 SaaS 产品机会",
           "小红书卡片：痛点-工具-结果"
         ],
         "recommendation": "快讯/素材池追踪",
-        "selectionReason": "入选原因：来源 Dev.to 的信号强度 20/25；AI/工具关键词：agent、gemini；热点场景：agent。",
+        "selectionReason": "入选原因：来源 Buzzing Product Hunt 的信号强度 13/25；AI/工具关键词：ai、agent；SaaS/商业关键词：support；热点场景：agent。",
         "nextAction": "建议：先放入素材池追踪 24-48 小时，观察是否有二次传播、竞品跟进或用户评论痛点。"
       },
       {
@@ -2860,7 +2941,7 @@
         "source": "Dev.to",
         "summary": "My best product has almost 5,000 registered users. It has earned about $100. Total. Ever. Its...",
         "publishedAt": "2026-12-13T16:53:22Z",
-        "rawSignal": 25.4,
+        "rawSignal": 27.4,
         "id": "36ecf8657687",
         "score": 58,
         "scoreBreakdown": {
@@ -2884,63 +2965,31 @@
         "nextAction": "建议：先放入素材池追踪 24-48 小时，观察是否有二次传播、竞品跟进或用户评论痛点。"
       },
       {
-        "title": "Which Parts of a WebMCP Tool Schema Reach Gemini?",
-        "url": "https://dev.to/gde/which-parts-of-a-webmcp-tool-schema-reach-gemini-3j8i",
-        "source": "Dev.to",
-        "summary": "My WebMCP tool declared that a route could be a string or a number. In the object prepared for one...",
-        "publishedAt": "2026-12-11T14:58:00Z",
-        "rawSignal": 28,
-        "id": "804fe8c97061",
-        "score": 58,
-        "scoreBreakdown": {
-          "signal": 25,
-          "relevance": 6,
-          "contentFit": 17,
-          "business": 4,
-          "recency": 6
-        },
-        "tags": [
-          "gemini",
-          "tool",
-          "mcp"
-        ],
-        "angles": [
-          "AI 工具/工作流拆解",
-          "MCP 生态应用清单",
-          "小红书卡片：痛点-工具-结果"
-        ],
-        "recommendation": "快讯/素材池追踪",
-        "selectionReason": "入选原因：来源 Dev.to 的信号强度 25/25；AI/工具关键词：gemini；内容适配关键词：tool；热点场景：mcp。",
-        "nextAction": "建议：先放入素材池追踪 24-48 小时，观察是否有二次传播、竞品跟进或用户评论痛点。"
-      },
-      {
-        "title": "Show HN: 让 AI 真正助力工作（无需编程）的免费入门套件",
-        "url": "https://aiautomationforbeginners.com/",
-        "source": "Buzzing Show HN",
-        "summary": "A free starter kit for getting real use from AI at work (no coding) (aiautomationforbeginners.com) 06:29 ↑ 1 HN Points",
-        "publishedAt": "2026-12-17T22:39:34.815Z",
-        "rawSignal": 13,
-        "id": "d0960ccc2690",
+        "title": "future-agi/omega ★1916",
+        "url": "https://github.com/future-agi/omega",
+        "source": "GitHub Trending Search",
+        "summary": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+        "publishedAt": "2026-12-10T07:24:56Z",
+        "rawSignal": 35,
+        "id": "d8ce408c4034",
         "score": 57,
         "scoreBreakdown": {
-          "signal": 13,
-          "relevance": 16,
+          "signal": 25,
+          "relevance": 10,
           "contentFit": 14,
           "business": 4,
-          "recency": 10
+          "recency": 4
         },
         "tags": [
           "ai",
-          "automation",
-          "coding"
+          "agent"
         ],
         "angles": [
           "AI 工具/工作流拆解",
-          "AI 编程提效实测",
           "小红书卡片：痛点-工具-结果"
         ],
         "recommendation": "快讯/素材池追踪",
-        "selectionReason": "入选原因：来源 Buzzing Show HN 的信号强度 13/25；AI/工具关键词：ai、automation、coding；热点场景：automation、coding。",
+        "selectionReason": "入选原因：来源 GitHub Trending Search 的信号强度 25/25；AI/工具关键词：ai、agent；热点场景：agent。",
         "nextAction": "建议：先放入素材池追踪 24-48 小时，观察是否有二次传播、竞品跟进或用户评论痛点。"
       },
       {
@@ -3006,7 +3055,67 @@
         "nextAction": "建议：先放入素材池追踪 24-48 小时，观察是否有二次传播、竞品跟进或用户评论痛点。"
       },
       {
-        "title": "MiniMaxAI/MiniMax-H3 ❤7455",
+        "title": "kevinke1203/a-share-mcp ★135",
+        "url": "https://github.com/kevinke1203/a-share-mcp",
+        "source": "GitHub Trending Search",
+        "summary": "🔥 A股 & 美股跨市场盯盘 MCP Server / AI Skill — 支持连板天梯、游资龙虎榜、板块主力资金、期货金价、美股产业映射A股题材与产业链拆解 | Claude Code / Cursor / OpenClaw 炒股复盘插件 (Powered by 马上雷达)",
+        "publishedAt": "2026-12-10T09:46:09Z",
+        "rawSignal": 27.06831126696174,
+        "id": "1b4001e895f2",
+        "score": 57,
+        "scoreBreakdown": {
+          "signal": 25,
+          "relevance": 10,
+          "contentFit": 14,
+          "business": 4,
+          "recency": 4
+        },
+        "tags": [
+          "ai",
+          "claude",
+          "mcp"
+        ],
+        "angles": [
+          "AI 工具/工作流拆解",
+          "MCP 生态应用清单",
+          "小红书卡片：痛点-工具-结果"
+        ],
+        "recommendation": "快讯/素材池追踪",
+        "selectionReason": "入选原因：来源 GitHub Trending Search 的信号强度 25/25；AI/工具关键词：ai、claude；热点场景：mcp。",
+        "nextAction": "建议：先放入素材池追踪 24-48 小时，观察是否有二次传播、竞品跟进或用户评论痛点。"
+      },
+      {
+        "title": "blsssdsavip/ai-trading-desk ★124",
+        "url": "https://github.com/blsssdsavip/ai-trading-desk",
+        "source": "GitHub Trending Search",
+        "summary": "A full AI trading desk on any model, in one repo: Grok Bots, open-source bots, MCP servers, skills, desk prompts and risk checklists.",
+        "publishedAt": "2026-12-11T16:41:29Z",
+        "rawSignal": 26.77528010406445,
+        "id": "d409900e09d7",
+        "score": 57,
+        "scoreBreakdown": {
+          "signal": 25,
+          "relevance": 6,
+          "contentFit": 17,
+          "business": 4,
+          "recency": 5
+        },
+        "tags": [
+          "ai",
+          "prompt",
+          "mcp"
+        ],
+        "angles": [
+          "AI 工具/工作流拆解",
+          "MCP 生态应用清单",
+          "小红书卡片：痛点-工具-结果"
+        ],
+        "recommendation": "快讯/素材池追踪",
+        "selectionReason": "入选原因：来源 GitHub Trending Search 的信号强度 25/25；AI/工具关键词：ai；内容适配关键词：prompt；热点场景：mcp。",
+        "nextAction": "建议：先放入素材池追踪 24-48 小时，观察是否有二次传播、竞品跟进或用户评论痛点。"
+      },
+      {
+        "title": "MiniMaxAI/MiniMax-H3 ❤7467",
         "url": "https://huggingface.co/MiniMaxAI/MiniMax-H3",
         "source": "Hugging Face Models",
         "summary": "image-text-to-video: minimax-h3, diffusers, safetensors, text-to-video, image-to-video, image-text-to-video, video-to-video, text-to-audio-video",
@@ -3035,12 +3144,42 @@
         "nextAction": "建议：先放入素材池追踪 24-48 小时，观察是否有二次传播、竞品跟进或用户评论痛点。"
       },
       {
+        "title": "Which Parts of a WebMCP Tool Schema Reach Gemini?",
+        "url": "https://dev.to/gde/which-parts-of-a-webmcp-tool-schema-reach-gemini-3j8i",
+        "source": "Dev.to",
+        "summary": "My WebMCP tool declared that a route could be a string or a number. In the object prepared for one...",
+        "publishedAt": "2026-12-11T14:58:00Z",
+        "rawSignal": 28,
+        "id": "804fe8c97061",
+        "score": 57,
+        "scoreBreakdown": {
+          "signal": 25,
+          "relevance": 6,
+          "contentFit": 17,
+          "business": 4,
+          "recency": 5
+        },
+        "tags": [
+          "gemini",
+          "tool",
+          "mcp"
+        ],
+        "angles": [
+          "AI 工具/工作流拆解",
+          "MCP 生态应用清单",
+          "小红书卡片：痛点-工具-结果"
+        ],
+        "recommendation": "快讯/素材池追踪",
+        "selectionReason": "入选原因：来源 Dev.to 的信号强度 25/25；AI/工具关键词：gemini；内容适配关键词：tool；热点场景：mcp。",
+        "nextAction": "建议：先放入素材池追踪 24-48 小时，观察是否有二次传播、竞品跟进或用户评论痛点。"
+      },
+      {
         "title": "Google Workspace will force outside AI agents onto its MCP servers on Feb 1,2027",
         "url": "https://opentools.ai/news/google-workspace-mcp-requirement-february-2027-ai-agents-gmail-drive-30-day-rule-guide",
         "source": "Hacker News",
         "summary": "Google Workspace will force outside AI agents onto its MCP servers on Feb 1,2027",
         "publishedAt": "2026-12-17T22:12:06Z",
-        "rawSignal": 8.25,
+        "rawSignal": 8.333333333333334,
         "id": "461ff8bce266",
         "score": 56,
         "scoreBreakdown": {
@@ -3067,12 +3206,12 @@
         "nextAction": "建议：先放入素材池追踪 24-48 小时，观察是否有二次传播、竞品跟进或用户评论痛点。"
       },
       {
-        "title": "bubugx/lumo ★514",
+        "title": "bubugx/lumo ★536",
         "url": "https://github.com/bubugx/lumo",
         "source": "GitHub Trending Search",
         "summary": "Lumo · 本地优先的 AI 工作台，支持 Agent 协作、插件扩展与私有部署",
         "publishedAt": "2026-12-08T13:59:03Z",
-        "rawSignal": 31.69445783232953,
+        "rawSignal": 31.839794285596444,
         "id": "f5a65b23c346",
         "score": 56,
         "scoreBreakdown": {
@@ -3095,40 +3234,12 @@
         "nextAction": "建议：先放入素材池追踪 24-48 小时，观察是否有二次传播、竞品跟进或用户评论痛点。"
       },
       {
-        "title": "mirabase/mirabase ★477",
-        "url": "https://github.com/mirabase/mirabase",
-        "source": "GitHub Trending Search",
-        "summary": "Agentic Dropbox. Files in, memory out: people and AI agents share files, knowledge and memory in one place, and each agent gets precise context.",
-        "publishedAt": "2026-12-07T09:34:39Z",
-        "rawSignal": 31.43542317289695,
-        "id": "56562284a4a2",
-        "score": 56,
-        "scoreBreakdown": {
-          "signal": 25,
-          "relevance": 10,
-          "contentFit": 14,
-          "business": 4,
-          "recency": 3
-        },
-        "tags": [
-          "ai",
-          "agent"
-        ],
-        "angles": [
-          "AI 工具/工作流拆解",
-          "小红书卡片：痛点-工具-结果"
-        ],
-        "recommendation": "快讯/素材池追踪",
-        "selectionReason": "入选原因：来源 GitHub Trending Search 的信号强度 25/25；AI/工具关键词：ai、agent；热点场景：agent。",
-        "nextAction": "建议：先放入素材池追踪 24-48 小时，观察是否有二次传播、竞品跟进或用户评论痛点。"
-      },
-      {
-        "title": "taskdeskdev/taskdesk ★193",
+        "title": "taskdeskdev/taskdesk ★202",
         "url": "https://github.com/taskdeskdev/taskdesk",
         "source": "GitHub Trending Search",
         "summary": "Background AI agents with your tools, logins and connectors. They work until done and bring you only what needs you. Self-hosted, any model, web, desktop and phone apps.",
         "publishedAt": "2026-12-03T22:49:52Z",
-        "rawSignal": 28.302413839441808,
+        "rawSignal": 28.459968303305704,
         "id": "b98bcba6e882",
         "score": 56,
         "scoreBreakdown": {
@@ -3180,34 +3291,6 @@
         "nextAction": "建议：先放入素材池追踪 24-48 小时，观察是否有二次传播、竞品跟进或用户评论痛点。"
       },
       {
-        "title": "Letting an AI agent take payments: approvals, limits and duplicate charges",
-        "url": "https://dev.to/mrrizwanali/letting-an-ai-agent-take-payments-approvals-limits-and-duplicate-charges-2o0o",
-        "source": "Dev.to",
-        "summary": "AI agents can now finish a sale, not just recommend a product. On December 9, AWS extended AgentCore...",
-        "publishedAt": "2026-12-15T21:38:14Z",
-        "rawSignal": 19.2,
-        "id": "876835defa82",
-        "score": 56,
-        "scoreBreakdown": {
-          "signal": 19,
-          "relevance": 10,
-          "contentFit": 14,
-          "business": 4,
-          "recency": 9
-        },
-        "tags": [
-          "ai",
-          "agent"
-        ],
-        "angles": [
-          "AI 工具/工作流拆解",
-          "小红书卡片：痛点-工具-结果"
-        ],
-        "recommendation": "快讯/素材池追踪",
-        "selectionReason": "入选原因：来源 Dev.to 的信号强度 19/25；AI/工具关键词：ai、agent；热点场景：agent。",
-        "nextAction": "建议：先放入素材池追踪 24-48 小时，观察是否有二次传播、竞品跟进或用户评论痛点。"
-      },
-      {
         "title": "Building a DSL-Powered API Testing Engine with Node.js: Six Months of Exploration",
         "url": "https://dev.to/nishikantaray/building-a-dsl-powered-api-testing-engine-with-nodejs-six-months-of-exploration-2lej",
         "source": "Dev.to",
@@ -3237,37 +3320,7 @@
         "nextAction": "建议：先放入素材池追踪 24-48 小时，观察是否有二次传播、竞品跟进或用户评论痛点。"
       },
       {
-        "title": "Show HN: Libretto – Making AI browser automations deterministic",
-        "url": "https://github.com/saffron-health/libretto",
-        "source": "Hacker News",
-        "summary": "Show HN: Libretto – Making AI browser automations deterministic",
-        "publishedAt": "2026-04-15T15:57:54Z",
-        "rawSignal": 26.041666666666664,
-        "id": "28baf5ce988d",
-        "score": 55,
-        "scoreBreakdown": {
-          "signal": 25,
-          "relevance": 12,
-          "contentFit": 14,
-          "business": 4,
-          "recency": 0
-        },
-        "tags": [
-          "ai",
-          "automation",
-          "browser"
-        ],
-        "angles": [
-          "AI 工具/工作流拆解",
-          "浏览器 Agent 场景",
-          "小红书卡片：痛点-工具-结果"
-        ],
-        "recommendation": "快讯/素材池追踪",
-        "selectionReason": "入选原因：来源 Hacker News 的信号强度 25/25；AI/工具关键词：ai、automation；热点场景：automation、browser。",
-        "nextAction": "建议：先放入素材池追踪 24-48 小时，观察是否有二次传播、竞品跟进或用户评论痛点。"
-      },
-      {
-        "title": "wrong-nebula/sculta ★31273",
+        "title": "wrong-nebula/sculta ★31730",
         "url": "https://github.com/wrong-nebula/sculta",
         "source": "GitHub Trending Search",
         "summary": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
@@ -3297,7 +3350,7 @@
         "nextAction": "建议：先放入素材池追踪 24-48 小时，观察是否有二次传播、竞品跟进或用户评论痛点。"
       },
       {
-        "title": "sai2fast/zword ★3232",
+        "title": "sai2fast/zword ★3260",
         "url": "https://github.com/sai2fast/zword",
         "source": "GitHub Trending Search",
         "summary": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
@@ -3325,12 +3378,40 @@
         "nextAction": "建议：先放入素材池追踪 24-48 小时，观察是否有二次传播、竞品跟进或用户评论痛点。"
       },
       {
-        "title": "ssesweb/local-mcp ★369",
+        "title": "mirabase/mirabase ★540",
+        "url": "https://github.com/mirabase/mirabase",
+        "source": "GitHub Trending Search",
+        "summary": "An open-source context system for AI agents and teams. Agentic Dropbox with memory and more: people and agents share versioned files and knowledge, and each agent gets cited context for its task.",
+        "publishedAt": "2026-12-07T09:34:39Z",
+        "rawSignal": 31.865578120852554,
+        "id": "56562284a4a2",
+        "score": 55,
+        "scoreBreakdown": {
+          "signal": 25,
+          "relevance": 10,
+          "contentFit": 14,
+          "business": 4,
+          "recency": 2
+        },
+        "tags": [
+          "ai",
+          "agent"
+        ],
+        "angles": [
+          "AI 工具/工作流拆解",
+          "小红书卡片：痛点-工具-结果"
+        ],
+        "recommendation": "快讯/素材池追踪",
+        "selectionReason": "入选原因：来源 GitHub Trending Search 的信号强度 25/25；AI/工具关键词：ai、agent；热点场景：agent。",
+        "nextAction": "建议：先放入素材池追踪 24-48 小时，观察是否有二次传播、竞品跟进或用户评论痛点。"
+      },
+      {
+        "title": "ssesweb/local-mcp ★377",
         "url": "https://github.com/ssesweb/local-mcp",
         "source": "GitHub Trending Search",
         "summary": "LocalMCP - Zero-server multi-agent orchestration across 67+ AI engines & local system MCP runtime with smart tunneling",
         "publishedAt": "2026-12-03T04:12:36Z",
-        "rawSignal": 30.54561379253596,
+        "rawSignal": 30.619934398697804,
         "id": "b90d3eb81abd",
         "score": 55,
         "scoreBreakdown": {
@@ -3385,7 +3466,7 @@
         "nextAction": "建议：先放入素材池追踪 24-48 小时，观察是否有二次传播、竞品跟进或用户评论痛点。"
       },
       {
-        "title": "openai/gpt-oss-120b ❤5517",
+        "title": "openai/gpt-oss-120b ❤5518",
         "url": "https://huggingface.co/openai/gpt-oss-120b",
         "source": "Hugging Face Models",
         "summary": "text-generation: transformers, safetensors, gpt_oss, text-generation, vllm, conversational, arxiv:2508.10925, license:apache-2.0",
@@ -3443,9 +3524,68 @@
         "recommendation": "快讯/素材池追踪",
         "selectionReason": "入选原因：来源 Hugging Face Models 的信号强度 25/25；AI/工具关键词：ai、llm、gpt。",
         "nextAction": "建议：先放入素材池追踪 24-48 小时，观察是否有二次传播、竞品跟进或用户评论痛点。"
+      },
+      {
+        "title": "Letting an AI agent take payments: approvals, limits and duplicate charges",
+        "url": "https://dev.to/mrrizwanali/letting-an-ai-agent-take-payments-approvals-limits-and-duplicate-charges-2o0o",
+        "source": "Dev.to",
+        "summary": "AI agents can now finish a sale, not just recommend a product. On December 9, AWS extended AgentCore...",
+        "publishedAt": "2026-12-15T21:38:14Z",
+        "rawSignal": 19.2,
+        "id": "876835defa82",
+        "score": 55,
+        "scoreBreakdown": {
+          "signal": 19,
+          "relevance": 10,
+          "contentFit": 14,
+          "business": 4,
+          "recency": 8
+        },
+        "tags": [
+          "ai",
+          "agent"
+        ],
+        "angles": [
+          "AI 工具/工作流拆解",
+          "小红书卡片：痛点-工具-结果"
+        ],
+        "recommendation": "快讯/素材池追踪",
+        "selectionReason": "入选原因：来源 Dev.to 的信号强度 19/25；AI/工具关键词：ai、agent；热点场景：agent。",
+        "nextAction": "建议：先放入素材池追踪 24-48 小时，观察是否有二次传播、竞品跟进或用户评论痛点。"
       }
     ],
     "独立开发案例库": [
+      {
+        "title": "Clueso Lets You Edit Video by Chatting: Pricing, Export Limits, and When Fliki Is Cheaper",
+        "url": "https://dev.to/paullovelace/clueso-lets-you-edit-video-by-chatting-pricing-export-limits-and-when-fliki-is-cheaper-5a96",
+        "source": "Dev.to",
+        "summary": "Clueso launched on Product Hunt on December 17, 2026 with the simplest pitch in video tools right...",
+        "publishedAt": "2026-12-17T17:42:06Z",
+        "rawSignal": 14.4,
+        "id": "58dabb57f3ba",
+        "score": 63,
+        "scoreBreakdown": {
+          "signal": 14,
+          "relevance": 12,
+          "contentFit": 17,
+          "business": 10,
+          "recency": 10
+        },
+        "tags": [
+          "video",
+          "launch",
+          "product hunt",
+          "tool"
+        ],
+        "angles": [
+          "AI 工具/工作流拆解",
+          "独立开发者/增长案例",
+          "小红书卡片：痛点-工具-结果"
+        ],
+        "recommendation": "独立开发案例库",
+        "selectionReason": "入选原因：来源 Dev.to 的信号强度 14/25；AI/工具关键词：video；独立开发/增长关键词：launch、product hunt；内容适配关键词：tool。",
+        "nextAction": "建议：加入案例库，补充创始人、定价、获客渠道和 MRR/增长线索，用作后续选题或产品机会素材。"
+      },
       {
         "title": "Our Product Hunt Demo Took Blender, Claude, Four Laptops and a Farm of Strangers",
         "url": "https://dev.to/lovestaco/our-product-hunt-demo-took-blender-claude-four-laptops-and-a-farm-of-strangers-2j30",
@@ -3477,51 +3617,20 @@
         "nextAction": "建议：加入案例库，补充创始人、定价、获客渠道和 MRR/增长线索，用作后续选题或产品机会素材。"
       },
       {
-        "title": "Clueso Lets You Edit Video by Chatting: Pricing, Export Limits, and When Fliki Is Cheaper",
-        "url": "https://dev.to/paullovelace/clueso-lets-you-edit-video-by-chatting-pricing-export-limits-and-when-fliki-is-cheaper-5a96",
-        "source": "Dev.to",
-        "summary": "Clueso launched on Product Hunt on December 17, 2026 with the simplest pitch in video tools right...",
-        "publishedAt": "2026-12-17T17:42:06Z",
-        "rawSignal": 10.2,
-        "id": "58dabb57f3ba",
-        "score": 59,
-        "scoreBreakdown": {
-          "signal": 10,
-          "relevance": 12,
-          "contentFit": 17,
-          "business": 10,
-          "recency": 10
-        },
-        "tags": [
-          "video",
-          "launch",
-          "product hunt",
-          "tool"
-        ],
-        "angles": [
-          "AI 工具/工作流拆解",
-          "独立开发者/增长案例",
-          "小红书卡片：痛点-工具-结果"
-        ],
-        "recommendation": "独立开发案例库",
-        "selectionReason": "入选原因：来源 Dev.to 的信号强度 10/25；AI/工具关键词：video；独立开发/增长关键词：launch、product hunt；内容适配关键词：tool。",
-        "nextAction": "建议：加入案例库，补充创始人、定价、获客渠道和 MRR/增长线索，用作后续选题或产品机会素材。"
-      },
-      {
         "title": "The Startup Café Weekly ☕ Edition 1, pull up a chair",
         "url": "https://dev.to/startupcafe/the-startup-cafe-weekly-edition-1-pull-up-a-chair-400",
         "source": "Dev.to",
         "summary": "🗓️ Week of 7 to 13 December 2026 · Edition №1 · First pour Hey friend, you made it. Sit down, your...",
         "publishedAt": "2026-12-17T09:34:46Z",
-        "rawSignal": 26.4,
+        "rawSignal": 28,
         "id": "a14955e3fe56",
-        "score": 59,
+        "score": 58,
         "scoreBreakdown": {
           "signal": 25,
           "relevance": 7,
           "contentFit": 10,
           "business": 7,
-          "recency": 10
+          "recency": 9
         },
         "tags": [
           "ai",
@@ -3544,13 +3653,13 @@
         "publishedAt": "2026-12-17T09:59:01Z",
         "rawSignal": 8.166666666666666,
         "id": "8eb03de33b54",
-        "score": 54,
+        "score": 53,
         "scoreBreakdown": {
           "signal": 8,
           "relevance": 15,
           "contentFit": 14,
           "business": 7,
-          "recency": 10
+          "recency": 9
         },
         "tags": [
           "agent",
@@ -3600,41 +3709,12 @@
     ],
     "观察名单": [
       {
-        "title": "Show HN: 我们打造了一个机器学习工程师智能体，在 OpenAI 的 MLE-bench 上名列前茅",
-        "url": "https://www.impulselabs.ai/",
-        "source": "Buzzing HN Front",
-        "summary": "We built an ML engineer agent that topped OpenAI's MLE-bench (www.impulselabs.ai) 12-17 ↑ 10 HN Points #Show HN",
-        "publishedAt": "2026-12-17T20:31:41.852Z",
-        "rawSignal": 13,
-        "id": "af7dffea43c9",
-        "score": 55,
-        "scoreBreakdown": {
-          "signal": 13,
-          "relevance": 14,
-          "contentFit": 14,
-          "business": 4,
-          "recency": 10
-        },
-        "tags": [
-          "ai",
-          "agent",
-          "openai"
-        ],
-        "angles": [
-          "AI 工具/工作流拆解",
-          "小红书卡片：痛点-工具-结果"
-        ],
-        "recommendation": "观察名单",
-        "selectionReason": "入选原因：来源 Buzzing HN Front 的信号强度 13/25；AI/工具关键词：ai、agent、openai；热点场景：agent。",
-        "nextAction": "建议：先放入素材池追踪 24-48 小时，观察是否有二次传播、竞品跟进或用户评论痛点。"
-      },
-      {
-        "title": "Joker-x-dev/DeftHand ★118",
+        "title": "Joker-x-dev/DeftHand ★128",
         "url": "https://github.com/Joker-x-dev/DeftHand",
         "source": "GitHub Trending Search",
         "summary": "An all-purpose phone agent: describe what you want and it operates your phone, or automate repeat work with rules and macros.",
         "publishedAt": "2026-12-12T03:41:07Z",
-        "rawSignal": 26.60437569114025,
+        "rawSignal": 26.88471768239399,
         "id": "bb8725e5e074",
         "score": 55,
         "scoreBreakdown": {
@@ -3713,6 +3793,34 @@
         "nextAction": "建议：先放入素材池追踪 24-48 小时，观察是否有二次传播、竞品跟进或用户评论痛点。"
       },
       {
+        "title": "I Tested 40 Prompt Injection Attacks on My AWS AI SRE. 12 Worked. Then I Fixed It.",
+        "url": "https://dev.to/aws-builders/i-tested-40-prompt-injection-attacks-on-my-aws-ai-sre-12-worked-then-i-fixed-it-1ojl",
+        "source": "Dev.to",
+        "summary": "The Well-Architected review skill found one hole in my read-only AI SRE on AWS. I attacked it live, fixed it and measured the result: steered root causes went from 12/40 to 0/40, with no latency cost.",
+        "publishedAt": "2026-12-15T13:09:15Z",
+        "rawSignal": 28,
+        "id": "862067767f7a",
+        "score": 54,
+        "scoreBreakdown": {
+          "signal": 25,
+          "relevance": 4,
+          "contentFit": 13,
+          "business": 4,
+          "recency": 8
+        },
+        "tags": [
+          "ai",
+          "prompt"
+        ],
+        "angles": [
+          "AI 工具/工作流拆解",
+          "小红书卡片：痛点-工具-结果"
+        ],
+        "recommendation": "观察名单",
+        "selectionReason": "入选原因：来源 Dev.to 的信号强度 25/25；AI/工具关键词：ai；内容适配关键词：prompt。",
+        "nextAction": "建议：暂不投入写作，只保留为观察名单；如果后续出现更多讨论或真实用户案例再升级。"
+      },
+      {
         "title": "We tripled our LLM traffic and halved the bill: a lane-by-lane teardown",
         "url": "https://dev.to/dm_maslennikov/we-tripled-our-llm-traffic-and-halved-the-bill-a-lane-by-lane-teardown-5113",
         "source": "Dev.to",
@@ -3743,72 +3851,12 @@
         "nextAction": "建议：先放入素材池追踪 24-48 小时，观察是否有二次传播、竞品跟进或用户评论痛点。"
       },
       {
-        "title": "How do I keep learning when AI writes the code?",
-        "url": "https://dev.to/balastrong/how-do-i-keep-learning-when-ai-writes-the-code-2i9j",
-        "source": "Dev.to",
-        "summary": "A new website, no new videos A few prompts were enough to redesign my website and update...",
-        "publishedAt": "2026-12-15T21:27:16Z",
-        "rawSignal": 12,
-        "id": "3fded41eb940",
-        "score": 54,
-        "scoreBreakdown": {
-          "signal": 12,
-          "relevance": 12,
-          "contentFit": 17,
-          "business": 4,
-          "recency": 9
-        },
-        "tags": [
-          "ai",
-          "video",
-          "prompt",
-          "design"
-        ],
-        "angles": [
-          "AI 工具/工作流拆解",
-          "小红书卡片：痛点-工具-结果"
-        ],
-        "recommendation": "观察名单",
-        "selectionReason": "入选原因：来源 Dev.to 的信号强度 12/25；AI/工具关键词：ai、video；内容适配关键词：prompt；热点场景：video、design。",
-        "nextAction": "建议：先放入素材池追踪 24-48 小时，观察是否有二次传播、竞品跟进或用户评论痛点。"
-      },
-      {
-        "title": "Muxlio: Durable orchestration for mixing AI coding agents with shell commands",
-        "url": "https://github.com/Muxlio/muxlio",
-        "source": "Hacker News",
-        "summary": "Muxlio: Durable orchestration for mixing AI coding agents with shell commands",
-        "publishedAt": "2026-12-17T18:59:04Z",
-        "rawSignal": 8.666666666666666,
-        "id": "0aa9971ab1e8",
-        "score": 53,
-        "scoreBreakdown": {
-          "signal": 9,
-          "relevance": 16,
-          "contentFit": 14,
-          "business": 4,
-          "recency": 10
-        },
-        "tags": [
-          "ai",
-          "agent",
-          "coding"
-        ],
-        "angles": [
-          "AI 工具/工作流拆解",
-          "AI 编程提效实测",
-          "小红书卡片：痛点-工具-结果"
-        ],
-        "recommendation": "观察名单",
-        "selectionReason": "入选原因：来源 Hacker News 的信号强度 9/25；AI/工具关键词：ai、agent、coding；热点场景：agent、coding。",
-        "nextAction": "建议：先放入素材池追踪 24-48 小时，观察是否有二次传播、竞品跟进或用户评论痛点。"
-      },
-      {
-        "title": "sarvarbekabdupattoyev/dictator-win ★1298",
+        "title": "sarvarbekabdupattoyev/dictator-win ★1299",
         "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
         "source": "GitHub Trending Search",
         "summary": "Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Telegram, and explore Deep Memory in an interactive graph.",
         "publishedAt": "2026-12-03T11:33:09Z",
-        "rawSignal": 34.908873208584225,
+        "rawSignal": 34.911546818454696,
         "id": "360e890db0b2",
         "score": 53,
         "scoreBreakdown": {
@@ -3831,7 +3879,7 @@
         "nextAction": "建议：先放入素材池追踪 24-48 小时，观察是否有二次传播、竞品跟进或用户评论痛点。"
       },
       {
-        "title": "Lightricks/LTX-2.5 ❤16129",
+        "title": "Lightricks/LTX-2.5 ❤16166",
         "url": "https://huggingface.co/Lightricks/LTX-2.5",
         "source": "Hugging Face Models",
         "summary": "image-to-video: diffusion-single-file, image-to-video, text-to-video, video-to-video, image-text-to-video, audio-to-video, text-to-audio, video-to-audio",
@@ -3859,52 +3907,147 @@
         "nextAction": "建议：先放入素材池追踪 24-48 小时，观察是否有二次传播、竞品跟进或用户评论痛点。"
       },
       {
-        "title": "ASNIPP v2 Development Update #1: The Snipping Tool Alternative With a Memory 🧠📸",
-        "url": "https://dev.to/akhourianmolkumar/asnipp-v2-development-update-1-the-snipping-tool-alternative-with-a-memory-22p",
+        "title": "How do I keep learning when AI writes the code?",
+        "url": "https://dev.to/balastrong/how-do-i-keep-learning-when-ai-writes-the-code-2i9j",
         "source": "Dev.to",
-        "summary": "Hi, it's me again! 👋 Remember when I said I was building my first C++ app? I'm building my...",
-        "publishedAt": "2026-12-13T05:01:19Z",
-        "rawSignal": 28,
-        "id": "1e0eb627d44c",
+        "summary": "A new website, no new videos A few prompts were enough to redesign my website and update...",
+        "publishedAt": "2026-12-15T21:27:16Z",
+        "rawSignal": 12,
+        "id": "3fded41eb940",
         "score": 53,
         "scoreBreakdown": {
-          "signal": 25,
-          "relevance": 4,
-          "contentFit": 13,
+          "signal": 12,
+          "relevance": 12,
+          "contentFit": 17,
           "business": 4,
-          "recency": 7
+          "recency": 8
         },
         "tags": [
           "ai",
-          "tool"
+          "video",
+          "prompt",
+          "design"
         ],
         "angles": [
           "AI 工具/工作流拆解",
           "小红书卡片：痛点-工具-结果"
         ],
         "recommendation": "观察名单",
-        "selectionReason": "入选原因：来源 Dev.to 的信号强度 25/25；AI/工具关键词：ai；内容适配关键词：tool。",
+        "selectionReason": "入选原因：来源 Dev.to 的信号强度 12/25；AI/工具关键词：ai、video；内容适配关键词：prompt；热点场景：video、design。",
+        "nextAction": "建议：先放入素材池追踪 24-48 小时，观察是否有二次传播、竞品跟进或用户评论痛点。"
+      },
+      {
+        "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+        "url": "https://wisdomtable.ai/",
+        "source": "Hacker News",
+        "summary": "Show HN: I'm 80 and built a wisdom playground with AI",
+        "publishedAt": "2026-12-16T23:02:25Z",
+        "rawSignal": 30,
+        "id": "7ae2946bb0aa",
+        "score": 52,
+        "scoreBreakdown": {
+          "signal": 25,
+          "relevance": 4,
+          "contentFit": 10,
+          "business": 4,
+          "recency": 9
+        },
+        "tags": [
+          "ai"
+        ],
+        "angles": [
+          "AI 工具/工作流拆解",
+          "小红书卡片：痛点-工具-结果"
+        ],
+        "recommendation": "观察名单",
+        "selectionReason": "入选原因：来源 Hacker News 的信号强度 25/25；AI/工具关键词：ai。",
         "nextAction": "建议：暂不投入写作，只保留为观察名单；如果后续出现更多讨论或真实用户案例再升级。"
       }
     ]
   },
   "sourceStats": {
+    "GitHub Trending Search": 40,
     "Dev.to": 21,
-    "GitHub Trending Search": 38,
-    "Hacker News": 7,
-    "Buzzing SideProject": 2,
-    "Buzzing Dev.to": 2,
+    "Buzzing HN Ask": 1,
+    "Hacker News": 6,
+    "Buzzing SideProject": 3,
+    "Buzzing HN Front": 1,
     "Buzzing Product Hunt": 3,
-    "Buzzing Show HN": 2,
     "Hugging Face Models": 4,
-    "Buzzing HN Front": 1
+    "Buzzing Dev.to": 1
   },
   "bySource": [
     {
       "source": "GitHub Trending Search",
-      "count": 38,
-      "averageScore": 62,
+      "count": 40,
+      "averageScore": 63,
       "items": [
+        {
+          "title": "xuliang2024/lowb ★390",
+          "url": "https://github.com/xuliang2024/lowb",
+          "source": "GitHub Trending Search",
+          "summary": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription & API relay price comparison tracker.",
+          "publishedAt": "2026-12-16T14:46:24Z",
+          "rawSignal": 30.737414059166934,
+          "id": "3db99e356c52",
+          "score": 88,
+          "scoreBreakdown": {
+            "signal": 25,
+            "relevance": 25,
+            "contentFit": 14,
+            "business": 15,
+            "recency": 9
+          },
+          "tags": [
+            "ai",
+            "agent",
+            "gpt",
+            "claude",
+            "gemini",
+            "api",
+            "subscription"
+          ],
+          "angles": [
+            "AI 工具/工作流拆解",
+            "海外 SaaS 产品机会",
+            "小红书卡片：痛点-工具-结果"
+          ],
+          "recommendation": "公众号深度文 + SaaS 机会评估",
+          "selectionReason": "入选原因：来源 GitHub Trending Search 的信号强度 25/25；AI/工具关键词：ai、agent、gpt；SaaS/商业关键词：api、subscription；热点场景：agent。",
+          "nextAction": "建议：先做 30 分钟资料核验，拆成“痛点 → 现有方案 → 商业化机会 → 可复制工作流”，再决定是否写公众号深度文。"
+        },
+        {
+          "title": "huizhi-ai/AI-IAM ★514",
+          "url": "https://github.com/huizhi-ai/AI-IAM",
+          "source": "GitHub Trending Search",
+          "summary": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
+          "publishedAt": "2026-12-16T08:59:17Z",
+          "rawSignal": 31.69445783232953,
+          "id": "571c10a57c86",
+          "score": 75,
+          "scoreBreakdown": {
+            "signal": 25,
+            "relevance": 16,
+            "contentFit": 14,
+            "business": 11,
+            "recency": 9
+          },
+          "tags": [
+            "ai",
+            "agent",
+            "api",
+            "mcp"
+          ],
+          "angles": [
+            "AI 工具/工作流拆解",
+            "海外 SaaS 产品机会",
+            "MCP 生态应用清单",
+            "小红书卡片：痛点-工具-结果"
+          ],
+          "recommendation": "公众号深度文 + SaaS 机会评估",
+          "selectionReason": "入选原因：来源 GitHub Trending Search 的信号强度 25/25；AI/工具关键词：ai、agent；SaaS/商业关键词：api；热点场景：agent、mcp。",
+          "nextAction": "建议：先做 30 分钟资料核验，拆成“痛点 → 现有方案 → 商业化机会 → 可复制工作流”，再决定是否写公众号深度文。"
+        },
         {
           "title": "xuliang2024/wechat-notify-agent ★461",
           "url": "https://github.com/xuliang2024/wechat-notify-agent",
@@ -3949,20 +4092,20 @@
           }
         },
         {
-          "title": "huizhi-ai/AI-IAM ★450",
-          "url": "https://github.com/huizhi-ai/AI-IAM",
+          "title": "rustyardorg/rustyard ★245",
+          "url": "https://github.com/rustyardorg/rustyard",
           "source": "GitHub Trending Search",
-          "summary": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
-          "publishedAt": "2026-12-16T08:59:17Z",
-          "rawSignal": 31.233412335023683,
-          "id": "571c10a57c86",
-          "score": 75,
+          "summary": "Free, open-source app store and package manager for Rust apps. Find Rust alternatives to programs you use (VS Code → Zed, grep → ripgrep) and install them on Windows, macOS and Linux. Includes an MCP server for AI agents, a REST API and an open registry.",
+          "publishedAt": "2026-12-14T13:17:13Z",
+          "rawSignal": 29.127480856827034,
+          "id": "27dcee7b0d13",
+          "score": 73,
           "scoreBreakdown": {
             "signal": 25,
             "relevance": 16,
             "contentFit": 14,
             "business": 11,
-            "recency": 9
+            "recency": 7
           },
           "tags": [
             "ai",
@@ -3981,20 +4124,20 @@
           "nextAction": "建议：先做 30 分钟资料核验，拆成“痛点 → 现有方案 → 商业化机会 → 可复制工作流”，再决定是否写公众号深度文。"
         },
         {
-          "title": "Jonnyhlkw/muse-xkit ★486",
+          "title": "Jonnyhlkw/muse-xkit ★508",
           "url": "https://github.com/Jonnyhlkw/muse-xkit",
           "source": "GitHub Trending Search",
           "summary": "Free, login-free X toolkit for AI agents: read posts & comments, search X in 5 languages, track trends & hot lists. No API key, no cookies — Python stdlib only.",
           "publishedAt": "2026-12-10T06:37:54Z",
-          "rawSignal": 31.500231689717076,
+          "rawSignal": 31.65374225869407,
           "id": "cb69ec57af76",
-          "score": 72,
+          "score": 71,
           "scoreBreakdown": {
             "signal": 25,
             "relevance": 14,
             "contentFit": 17,
             "business": 11,
-            "recency": 5
+            "recency": 4
           },
           "tags": [
             "ai",
@@ -4010,75 +4153,6 @@
           "recommendation": "公众号深度文 + SaaS 机会评估",
           "selectionReason": "入选原因：来源 GitHub Trending Search 的信号强度 25/25；AI/工具关键词：ai、agent；SaaS/商业关键词：api；内容适配关键词：tool。",
           "nextAction": "建议：先做 30 分钟资料核验，拆成“痛点 → 现有方案 → 商业化机会 → 可复制工作流”，再决定是否写公众号深度文。"
-        },
-        {
-          "title": "mocasus/unprompted ★735",
-          "url": "https://github.com/mocasus/unprompted",
-          "source": "GitHub Trending Search",
-          "summary": "Art-directed web design engine & anti-slop filter for AI coding agents: 7 WCAG-checked archetypes, Tailwind v4 & shadcn exporters, 67-check evidence gate + auto-fixer, and a 6-tool MCP server.",
-          "publishedAt": "2026-11-29T15:09:21Z",
-          "rawSignal": 32.935022514699995,
-          "id": "5c77c8b3affe",
-          "score": 69,
-          "scoreBreakdown": {
-            "signal": 25,
-            "relevance": 20,
-            "contentFit": 20,
-            "business": 4,
-            "recency": 0
-          },
-          "tags": [
-            "ai",
-            "agent",
-            "coding",
-            "tool",
-            "prompt",
-            "mcp",
-            "design"
-          ],
-          "angles": [
-            "AI 工具/工作流拆解",
-            "MCP 生态应用清单",
-            "AI 编程提效实测",
-            "小红书卡片：痛点-工具-结果"
-          ],
-          "recommendation": "小红书工具卡 + 实测教程",
-          "selectionReason": "入选原因：来源 GitHub Trending Search 的信号强度 25/25；AI/工具关键词：ai、agent、coding；内容适配关键词：tool、prompt；热点场景：agent、coding、mcp。",
-          "nextAction": "建议：做一张小红书卡片，标题突出具体人群和结果；同时找 2-3 个同类工具做实测对比。"
-        },
-        {
-          "title": "DicSeek/gemlatch ★457",
-          "url": "https://github.com/DicSeek/gemlatch",
-          "source": "GitHub Trending Search",
-          "summary": "Turn Gemini Web into a local Coding Agent or a 0-token-wait subagent for Claude Code, Cursor & Antigravity — Zero plugins, 100% official MCP, single Rust binary, any language, sandboxed patch & rollback | 把 Gemini 网页端变成你的本地 Coding Agent 与省额子代理",
-          "publishedAt": "2026-11-30T11:27:43Z",
-          "rawSignal": 31.286923824030954,
-          "id": "4344476e63ed",
-          "score": 68,
-          "scoreBreakdown": {
-            "signal": 25,
-            "relevance": 25,
-            "contentFit": 14,
-            "business": 4,
-            "recency": 0
-          },
-          "tags": [
-            "ai",
-            "agent",
-            "claude",
-            "gemini",
-            "coding",
-            "mcp"
-          ],
-          "angles": [
-            "AI 工具/工作流拆解",
-            "MCP 生态应用清单",
-            "AI 编程提效实测",
-            "小红书卡片：痛点-工具-结果"
-          ],
-          "recommendation": "小红书工具卡 + 实测教程",
-          "selectionReason": "入选原因：来源 GitHub Trending Search 的信号强度 25/25；AI/工具关键词：ai、agent、claude；热点场景：agent、coding、mcp。",
-          "nextAction": "建议：做一张小红书卡片，标题突出具体人群和结果；同时找 2-3 个同类工具做实测对比。"
         }
       ]
     },
@@ -4095,7 +4169,7 @@
           "publishedAt": "2026-12-15T14:42:19Z",
           "rawSignal": 14.2,
           "id": "ac353f9040a0",
-          "score": 78,
+          "score": 77,
           "scoreBreakdown": {
             "signal": 17,
             "relevance": 16,
@@ -4137,7 +4211,7 @@
           "source": "Dev.to",
           "summary": "Gemini Decision 2 replaces Decision 1 on the Gemini Decisions API at the same price. Six benchmark runs per model on 48 labelled support tickets, a 1 to 100 question latency test, new confidence cutoffs, and an ADK agent switched over and tested in the terminal and the web UI.",
           "publishedAt": "2026-12-16T22:04:09Z",
-          "rawSignal": 17.8,
+          "rawSignal": 18,
           "id": "2e6b263e1034",
           "score": 74,
           "scoreBreakdown": {
@@ -4161,36 +4235,6 @@
           "recommendation": "公众号深度文 + SaaS 机会评估",
           "selectionReason": "入选原因：来源 Dev.to 的信号强度 18/25；AI/工具关键词：agent、gemini；SaaS/商业关键词：api、support；热点场景：agent。",
           "nextAction": "建议：先做 30 分钟资料核验，拆成“痛点 → 现有方案 → 商业化机会 → 可复制工作流”，再决定是否写公众号深度文。"
-        },
-        {
-          "title": "Retell Removed an Endpoint in July. My App Told Every Agency Their API Key Was Invalid.",
-          "url": "https://dev.to/nabeelbaghoor/retell-removed-an-endpoint-in-july-my-app-told-every-agency-their-api-key-was-invalid-3cgi",
-          "source": "Dev.to",
-          "summary": "VoiceDash, the white-label client portal I build for voice AI agencies, has an \"Import from Retell\"...",
-          "publishedAt": "2026-12-11T21:37:14Z",
-          "rawSignal": 21,
-          "id": "4dc6c41087e2",
-          "score": 66,
-          "scoreBreakdown": {
-            "signal": 21,
-            "relevance": 14,
-            "contentFit": 14,
-            "business": 11,
-            "recency": 6
-          },
-          "tags": [
-            "ai",
-            "voice",
-            "api"
-          ],
-          "angles": [
-            "AI 工具/工作流拆解",
-            "海外 SaaS 产品机会",
-            "小红书卡片：痛点-工具-结果"
-          ],
-          "recommendation": "小红书工具卡 + 实测教程",
-          "selectionReason": "入选原因：来源 Dev.to 的信号强度 21/25；AI/工具关键词：ai、voice；SaaS/商业关键词：api；热点场景：voice。",
-          "nextAction": "建议：做一张小红书卡片，标题突出具体人群和结果；同时找 2-3 个同类工具做实测对比。"
         },
         {
           "title": "AI Agent Loops in 2026: Why Your Zapier Bill Hits $1,179/mo (Exact Zapier vs Make vs n8n + LLM Token Math)",
@@ -4222,6 +4266,36 @@
           ],
           "recommendation": "小红书工具卡 + 实测教程",
           "selectionReason": "入选原因：来源 Dev.to 的信号强度 8/25；AI/工具关键词：ai、agent、llm；SaaS/商业关键词：api；热点场景：agent、automation。",
+          "nextAction": "建议：做一张小红书卡片，标题突出具体人群和结果；同时找 2-3 个同类工具做实测对比。"
+        },
+        {
+          "title": "Retell Removed an Endpoint in July. My App Told Every Agency Their API Key Was Invalid.",
+          "url": "https://dev.to/nabeelbaghoor/retell-removed-an-endpoint-in-july-my-app-told-every-agency-their-api-key-was-invalid-3cgi",
+          "source": "Dev.to",
+          "summary": "VoiceDash, the white-label client portal I build for voice AI agencies, has an \"Import from Retell\"...",
+          "publishedAt": "2026-12-11T21:37:14Z",
+          "rawSignal": 21,
+          "id": "4dc6c41087e2",
+          "score": 65,
+          "scoreBreakdown": {
+            "signal": 21,
+            "relevance": 14,
+            "contentFit": 14,
+            "business": 11,
+            "recency": 5
+          },
+          "tags": [
+            "ai",
+            "voice",
+            "api"
+          ],
+          "angles": [
+            "AI 工具/工作流拆解",
+            "海外 SaaS 产品机会",
+            "小红书卡片：痛点-工具-结果"
+          ],
+          "recommendation": "小红书工具卡 + 实测教程",
+          "selectionReason": "入选原因：来源 Dev.to 的信号强度 21/25；AI/工具关键词：ai、voice；SaaS/商业关键词：api；热点场景：voice。",
           "nextAction": "建议：做一张小红书卡片，标题突出具体人群和结果；同时找 2-3 个同类工具做实测对比。"
         },
         {
@@ -4269,8 +4343,8 @@
     },
     {
       "source": "Hacker News",
-      "count": 7,
-      "averageScore": 57,
+      "count": 6,
+      "averageScore": 56,
       "items": [
         {
           "title": "Browser in the Agent API",
@@ -4278,9 +4352,9 @@
           "source": "Hacker News",
           "summary": "Browser in the Agent API",
           "publishedAt": "2026-12-15T15:13:59Z",
-          "rawSignal": 23.416666666666664,
+          "rawSignal": 23.041666666666664,
           "id": "09d7cfbf636a",
-          "score": 69,
+          "score": 68,
           "scoreBreakdown": {
             "signal": 23,
             "relevance": 12,
@@ -4309,7 +4383,7 @@
           "source": "Hacker News",
           "summary": "Google Workspace will force outside AI agents onto its MCP servers on Feb 1,2027",
           "publishedAt": "2026-12-17T22:12:06Z",
-          "rawSignal": 8.25,
+          "rawSignal": 8.333333333333334,
           "id": "461ff8bce266",
           "score": 56,
           "scoreBreakdown": {
@@ -4381,36 +4455,6 @@
           }
         },
         {
-          "title": "Show HN: Libretto – Making AI browser automations deterministic",
-          "url": "https://github.com/saffron-health/libretto",
-          "source": "Hacker News",
-          "summary": "Show HN: Libretto – Making AI browser automations deterministic",
-          "publishedAt": "2026-04-15T15:57:54Z",
-          "rawSignal": 26.041666666666664,
-          "id": "28baf5ce988d",
-          "score": 55,
-          "scoreBreakdown": {
-            "signal": 25,
-            "relevance": 12,
-            "contentFit": 14,
-            "business": 4,
-            "recency": 0
-          },
-          "tags": [
-            "ai",
-            "automation",
-            "browser"
-          ],
-          "angles": [
-            "AI 工具/工作流拆解",
-            "浏览器 Agent 场景",
-            "小红书卡片：痛点-工具-结果"
-          ],
-          "recommendation": "快讯/素材池追踪",
-          "selectionReason": "入选原因：来源 Hacker News 的信号强度 25/25；AI/工具关键词：ai、automation；热点场景：automation、browser。",
-          "nextAction": "建议：先放入素材池追踪 24-48 小时，观察是否有二次传播、竞品跟进或用户评论痛点。"
-        },
-        {
           "title": "Show HN: My coding agents launch from tasks with full context (no signup)",
           "url": "https://karea.app",
           "source": "Hacker News",
@@ -4418,13 +4462,13 @@
           "publishedAt": "2026-12-17T09:59:01Z",
           "rawSignal": 8.166666666666666,
           "id": "8eb03de33b54",
-          "score": 54,
+          "score": 53,
           "scoreBreakdown": {
             "signal": 8,
             "relevance": 15,
             "contentFit": 14,
             "business": 7,
-            "recency": 10
+            "recency": 9
           },
           "tags": [
             "agent",
@@ -4440,6 +4484,36 @@
           "recommendation": "独立开发案例库",
           "selectionReason": "入选原因：来源 Hacker News 的信号强度 8/25；AI/工具关键词：agent、coding；独立开发/增长关键词：launch；热点场景：agent、coding。",
           "nextAction": "建议：加入案例库，补充创始人、定价、获客渠道和 MRR/增长线索，用作后续选题或产品机会素材。"
+        },
+        {
+          "title": "Launch HN: Coverage Cat (YC S22) – Umbrella insurance via your personal agent",
+          "url": "https://www.coveragecat.com/",
+          "source": "Hacker News",
+          "summary": "Launch HN: Coverage Cat (YC S22) – Umbrella insurance via your personal agent",
+          "publishedAt": "2026-09-22T17:26:36Z",
+          "rawSignal": 16.5,
+          "id": "566be4095e3a",
+          "score": 53,
+          "scoreBreakdown": {
+            "signal": 17,
+            "relevance": 15,
+            "contentFit": 14,
+            "business": 7,
+            "recency": 0
+          },
+          "tags": [
+            "agent",
+            "rag",
+            "launch"
+          ],
+          "angles": [
+            "AI 工具/工作流拆解",
+            "独立开发者/增长案例",
+            "小红书卡片：痛点-工具-结果"
+          ],
+          "recommendation": "独立开发案例库",
+          "selectionReason": "入选原因：来源 Hacker News 的信号强度 17/25；AI/工具关键词：agent、rag；独立开发/增长关键词：launch；热点场景：agent、rag。",
+          "nextAction": "建议：加入案例库，补充创始人、定价、获客渠道和 MRR/增长线索，用作后续选题或产品机会素材。"
         }
       ]
     },
@@ -4449,7 +4523,7 @@
       "averageScore": 55,
       "items": [
         {
-          "title": "MiniMaxAI/MiniMax-H3 ❤7455",
+          "title": "MiniMaxAI/MiniMax-H3 ❤7467",
           "url": "https://huggingface.co/MiniMaxAI/MiniMax-H3",
           "source": "Hugging Face Models",
           "summary": "image-text-to-video: minimax-h3, diffusers, safetensors, text-to-video, image-to-video, image-text-to-video, video-to-video, text-to-audio-video",
@@ -4478,7 +4552,7 @@
           "nextAction": "建议：先放入素材池追踪 24-48 小时，观察是否有二次传播、竞品跟进或用户评论痛点。"
         },
         {
-          "title": "openai/gpt-oss-120b ❤5517",
+          "title": "openai/gpt-oss-120b ❤5518",
           "url": "https://huggingface.co/openai/gpt-oss-120b",
           "source": "Hugging Face Models",
           "summary": "text-generation: transformers, safetensors, gpt_oss, text-generation, vllm, conversational, arxiv:2508.10925, license:apache-2.0",
@@ -4538,7 +4612,7 @@
           "nextAction": "建议：先放入素材池追踪 24-48 小时，观察是否有二次传播、竞品跟进或用户评论痛点。"
         },
         {
-          "title": "Lightricks/LTX-2.5 ❤16129",
+          "title": "Lightricks/LTX-2.5 ❤16166",
           "url": "https://huggingface.co/Lightricks/LTX-2.5",
           "source": "Hugging Face Models",
           "summary": "image-to-video: diffusion-single-file, image-to-video, text-to-video, video-to-video, image-text-to-video, audio-to-video, text-to-audio, video-to-audio",
@@ -4568,106 +4642,9 @@
       ]
     },
     {
-      "source": "Buzzing Product Hunt",
+      "source": "Buzzing SideProject",
       "count": 3,
       "averageScore": 58,
-      "items": [
-        {
-          "title": "Paradev Cloud - 在云端工作空间中运行你的编程智能体",
-          "url": "https://www.producthunt.com/r/E7JQDHGL5TAWIW",
-          "source": "Buzzing Product Hunt",
-          "summary": "Run your coding agents in cloud workspaces (www.producthunt.com) 12-16 ↑ 153 PH Upvotes",
-          "publishedAt": "2026-12-16T16:47:49.552Z",
-          "rawSignal": 13,
-          "id": "05d91a751482",
-          "score": 60,
-          "scoreBreakdown": {
-            "signal": 13,
-            "relevance": 16,
-            "contentFit": 14,
-            "business": 8,
-            "recency": 9
-          },
-          "tags": [
-            "agent",
-            "coding",
-            "workspace"
-          ],
-          "angles": [
-            "AI 工具/工作流拆解",
-            "海外 SaaS 产品机会",
-            "AI 编程提效实测",
-            "小红书卡片：痛点-工具-结果"
-          ],
-          "recommendation": "快讯/素材池追踪",
-          "selectionReason": "入选原因：来源 Buzzing Product Hunt 的信号强度 13/25；AI/工具关键词：agent、coding；SaaS/商业关键词：workspace；热点场景：agent、coding。",
-          "nextAction": "建议：先放入素材池追踪 24-48 小时，观察是否有二次传播、竞品跟进或用户评论痛点。"
-        },
-        {
-          "title": "Gleap 2 - 将用户支持工单转化为已合并代码的 AI 智能体",
-          "url": "https://www.producthunt.com/r/535X7VJ3EF67GX",
-          "source": "Buzzing Product Hunt",
-          "summary": "AI agents that turn user support tickets into merged code (www.producthunt.com) 12-16 ↑ 169 PH Upvotes",
-          "publishedAt": "2026-12-17T08:15:37.661Z",
-          "rawSignal": 13,
-          "id": "edd78798a233",
-          "score": 59,
-          "scoreBreakdown": {
-            "signal": 13,
-            "relevance": 14,
-            "contentFit": 14,
-            "business": 8,
-            "recency": 10
-          },
-          "tags": [
-            "ai",
-            "agent",
-            "support"
-          ],
-          "angles": [
-            "AI 工具/工作流拆解",
-            "海外 SaaS 产品机会",
-            "小红书卡片：痛点-工具-结果"
-          ],
-          "recommendation": "快讯/素材池追踪",
-          "selectionReason": "入选原因：来源 Buzzing Product Hunt 的信号强度 13/25；AI/工具关键词：ai、agent；SaaS/商业关键词：support；热点场景：agent。",
-          "nextAction": "建议：先放入素材池追踪 24-48 小时，观察是否有二次传播、竞品跟进或用户评论痛点。"
-        },
-        {
-          "title": "SparrowCRM - 统一上下文 AI CRM，助力客户调研、触达与留存",
-          "url": "https://www.producthunt.com/r/SZVY43BH35NF2W",
-          "source": "Buzzing Product Hunt",
-          "summary": "*{padding:0;margin:0;overflow:hidden}html,body{height:100%}img,span{position:absolute;width:100%;top:0;bottom:0;margin:auto}span{height:1.5em;text-align:center;font:48px/1.5 sans-serif;color:white;text-shadow:0 0 0.5em black}▶\" frameborder=\"0\" allow=\"accelerometer; autoplay; encr",
-          "publishedAt": "2026-12-16T14:23:57.315Z",
-          "rawSignal": 13,
-          "id": "a2a1567970fc",
-          "score": 54,
-          "scoreBreakdown": {
-            "signal": 13,
-            "relevance": 10,
-            "contentFit": 14,
-            "business": 8,
-            "recency": 9
-          },
-          "tags": [
-            "ai",
-            "crm"
-          ],
-          "angles": [
-            "AI 工具/工作流拆解",
-            "海外 SaaS 产品机会",
-            "小红书卡片：痛点-工具-结果"
-          ],
-          "recommendation": "观察名单",
-          "selectionReason": "入选原因：来源 Buzzing Product Hunt 的信号强度 13/25；AI/工具关键词：ai；SaaS/商业关键词：crm；热点场景：crm。",
-          "nextAction": "建议：先放入素材池追踪 24-48 小时，观察是否有二次传播、竞品跟进或用户评论痛点。"
-        }
-      ]
-    },
-    {
-      "source": "Buzzing SideProject",
-      "count": 2,
-      "averageScore": 62,
       "items": [
         {
           "title": "用ChatGPT编写氛围代码简直痛苦至极，但我居然完成了一个项目",
@@ -4753,33 +4730,168 @@
               "工具"
             ]
           }
+        },
+        {
+          "title": "我开发了一个\"免登录\"的GIF转Lottie工具，以此摆脱对After Effects的依赖。刚获得首批付费客户，现需征询意见：当前功能是否存在缺失？",
+          "url": "https://old.reddit.com/r/SideProject/comments/1qxhxw6/i_built_a_nologin_gif_to_lottie_converter_to/",
+          "source": "Buzzing SideProject",
+          "summary": "I built a \"No-Login\" GIF to Lottie converter to escape After Effects. Just got my first paying customers and need advice on what''s missing. (old.reddit.com) 02-06 ↑ 3 Reddit Upvotes",
+          "publishedAt": "2026-02-06T18:56:51.980Z",
+          "rawSignal": 16,
+          "id": "79b14559b58a",
+          "score": 52,
+          "scoreBreakdown": {
+            "signal": 19,
+            "relevance": 8,
+            "contentFit": 9,
+            "business": 16,
+            "recency": 0
+          },
+          "tags": [
+            "customer",
+            "用户吐槽",
+            "开发机会"
+          ],
+          "angles": [
+            "用户吐槽 → 开发机会",
+            "海外 SaaS 产品机会",
+            "小红书卡片：痛点-工具-结果"
+          ],
+          "recommendation": "用户吐槽/开发机会",
+          "selectionReason": "入选原因：来源 Buzzing SideProject 的信号强度 19/25；用户负反馈：missing；SaaS/商业关键词：customer。",
+          "nextAction": "建议：把这条负反馈当作开发机会处理，先追原帖评论确认高频痛点，再拆 MVP 替代方案：目标用户、现有 SaaS 不好用点、愿付费场景、可 1 周验证的最小功能。",
+          "opportunity": {
+            "type": "用户吐槽/开发机会",
+            "complaintHits": [
+              "missing"
+            ],
+            "contextHits": [
+              "工具"
+            ]
+          }
         }
       ]
     },
     {
-      "source": "Buzzing Dev.to",
-      "count": 2,
-      "averageScore": 60,
+      "source": "Buzzing Product Hunt",
+      "count": 3,
+      "averageScore": 57,
       "items": [
         {
-          "title": "我在自己的 AWS AI SRE 上测试了 40 种提示注入攻击，12 种奏效。随后我修复了问题。",
-          "url": "https://dev.to/aws-builders/i-tested-40-prompt-injection-attacks-on-my-aws-ai-sre-12-worked-then-i-fixed-it-1ojl",
-          "source": "Buzzing Dev.to",
-          "summary": "I Tested 40 Prompt Injection Attacks on My AWS AI SRE. 12 Worked. Then I Fixed It. (dev.to) 12-04",
-          "publishedAt": "2026-12-15T22:41:54.684Z",
-          "rawSignal": 16,
-          "id": "862067767f7a",
-          "score": 65,
+          "title": "Paradev Cloud - 在云端工作空间中运行你的编程智能体",
+          "url": "https://www.producthunt.com/r/E7JQDHGL5TAWIW",
+          "source": "Buzzing Product Hunt",
+          "summary": "Run your coding agents in cloud workspaces (www.producthunt.com) 12-16 ↑ 153 PH Upvotes",
+          "publishedAt": "2026-12-16T16:47:49.552Z",
+          "rawSignal": 13,
+          "id": "05d91a751482",
+          "score": 60,
           "scoreBreakdown": {
-            "signal": 19,
-            "relevance": 8,
-            "contentFit": 17,
-            "business": 12,
+            "signal": 13,
+            "relevance": 16,
+            "contentFit": 14,
+            "business": 8,
+            "recency": 9
+          },
+          "tags": [
+            "agent",
+            "coding",
+            "workspace"
+          ],
+          "angles": [
+            "AI 工具/工作流拆解",
+            "海外 SaaS 产品机会",
+            "AI 编程提效实测",
+            "小红书卡片：痛点-工具-结果"
+          ],
+          "recommendation": "快讯/素材池追踪",
+          "selectionReason": "入选原因：来源 Buzzing Product Hunt 的信号强度 13/25；AI/工具关键词：agent、coding；SaaS/商业关键词：workspace；热点场景：agent、coding。",
+          "nextAction": "建议：先放入素材池追踪 24-48 小时，观察是否有二次传播、竞品跟进或用户评论痛点。"
+        },
+        {
+          "title": "Gleap 2 - 将用户支持工单转化为已合并代码的 AI 智能体",
+          "url": "https://www.producthunt.com/r/535X7VJ3EF67GX",
+          "source": "Buzzing Product Hunt",
+          "summary": "AI agents that turn user support tickets into merged code (www.producthunt.com) 12-16 ↑ 169 PH Upvotes",
+          "publishedAt": "2026-12-17T08:15:37.661Z",
+          "rawSignal": 13,
+          "id": "edd78798a233",
+          "score": 58,
+          "scoreBreakdown": {
+            "signal": 13,
+            "relevance": 14,
+            "contentFit": 14,
+            "business": 8,
             "recency": 9
           },
           "tags": [
             "ai",
-            "prompt",
+            "agent",
+            "support"
+          ],
+          "angles": [
+            "AI 工具/工作流拆解",
+            "海外 SaaS 产品机会",
+            "小红书卡片：痛点-工具-结果"
+          ],
+          "recommendation": "快讯/素材池追踪",
+          "selectionReason": "入选原因：来源 Buzzing Product Hunt 的信号强度 13/25；AI/工具关键词：ai、agent；SaaS/商业关键词：support；热点场景：agent。",
+          "nextAction": "建议：先放入素材池追踪 24-48 小时，观察是否有二次传播、竞品跟进或用户评论痛点。"
+        },
+        {
+          "title": "SparrowCRM - 统一上下文 AI CRM，助力客户调研、触达与留存",
+          "url": "https://www.producthunt.com/r/SZVY43BH35NF2W",
+          "source": "Buzzing Product Hunt",
+          "summary": "*{padding:0;margin:0;overflow:hidden}html,body{height:100%}img,span{position:absolute;width:100%;top:0;bottom:0;margin:auto}span{height:1.5em;text-align:center;font:48px/1.5 sans-serif;color:white;text-shadow:0 0 0.5em black}▶\" frameborder=\"0\" allow=\"accelerometer; autoplay; encr",
+          "publishedAt": "2026-12-16T14:23:57.315Z",
+          "rawSignal": 13,
+          "id": "a2a1567970fc",
+          "score": 54,
+          "scoreBreakdown": {
+            "signal": 13,
+            "relevance": 10,
+            "contentFit": 14,
+            "business": 8,
+            "recency": 9
+          },
+          "tags": [
+            "ai",
+            "crm"
+          ],
+          "angles": [
+            "AI 工具/工作流拆解",
+            "海外 SaaS 产品机会",
+            "小红书卡片：痛点-工具-结果"
+          ],
+          "recommendation": "观察名单",
+          "selectionReason": "入选原因：来源 Buzzing Product Hunt 的信号强度 13/25；AI/工具关键词：ai；SaaS/商业关键词：crm；热点场景：crm。",
+          "nextAction": "建议：先放入素材池追踪 24-48 小时，观察是否有二次传播、竞品跟进或用户评论痛点。"
+        }
+      ]
+    },
+    {
+      "source": "Buzzing HN Ask",
+      "count": 1,
+      "averageScore": 72,
+      "items": [
+        {
+          "title": "吐槽一下我的工作流：我强迫我的前沿模型和本地模型一起工作",
+          "url": "https://news.ycombinator.com/item?id=50947925",
+          "source": "Buzzing HN Ask",
+          "summary": "Roast my workflow: I force my frontier models to work with local models (news.ycombinator.com) 15:06 ↑ 1 HN Points",
+          "publishedAt": "2026-12-18T07:11:51.071Z",
+          "rawSignal": 16,
+          "id": "9397aa560122",
+          "score": 72,
+          "scoreBreakdown": {
+            "signal": 19,
+            "relevance": 10,
+            "contentFit": 18,
+            "business": 15,
+            "recency": 10
+          },
+          "tags": [
+            "workflow",
             "用户吐槽",
             "开发机会"
           ],
@@ -4789,18 +4901,73 @@
             "小红书卡片：痛点-工具-结果"
           ],
           "recommendation": "用户吐槽/开发机会",
-          "selectionReason": "入选原因：来源 Buzzing Dev.to 的信号强度 19/25；用户负反馈：问题；AI/工具关键词：ai；内容适配关键词：prompt。",
+          "selectionReason": "入选原因：来源 Buzzing HN Ask 的信号强度 19/25；用户负反馈：吐槽；AI/工具关键词：workflow；热点场景：workflow。",
           "nextAction": "建议：把这条负反馈当作开发机会处理，先追原帖评论确认高频痛点，再拆 MVP 替代方案：目标用户、现有 SaaS 不好用点、愿付费场景、可 1 周验证的最小功能。",
           "opportunity": {
             "type": "用户吐槽/开发机会",
             "complaintHits": [
-              "问题"
+              "吐槽"
+            ],
+            "contextHits": [
+              "workflow",
+              "工作流"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "source": "Buzzing HN Front",
+      "count": 1,
+      "averageScore": 67,
+      "items": [
+        {
+          "title": "开源的约 30 MB Go 语言替代方案，替代 OpenAI Skydive",
+          "url": "https://github.com/web-casa/divemakeup",
+          "source": "Buzzing HN Front",
+          "summary": "Open-source 30 MB Go alternative to OpenAI Skydive (github.com) 13:30 ↑ 10 HN Points",
+          "publishedAt": "2026-12-18T06:07:43.063Z",
+          "rawSignal": 16,
+          "id": "75dcf071e3ca",
+          "score": 67,
+          "scoreBreakdown": {
+            "signal": 19,
+            "relevance": 12,
+            "contentFit": 14,
+            "business": 12,
+            "recency": 10
+          },
+          "tags": [
+            "ai",
+            "openai",
+            "用户吐槽",
+            "开发机会"
+          ],
+          "angles": [
+            "用户吐槽 → 开发机会",
+            "AI 工具/工作流拆解",
+            "小红书卡片：痛点-工具-结果"
+          ],
+          "recommendation": "用户吐槽/开发机会",
+          "selectionReason": "入选原因：来源 Buzzing HN Front 的信号强度 19/25；用户负反馈：替代；AI/工具关键词：ai、openai。",
+          "nextAction": "建议：把这条负反馈当作开发机会处理，先追原帖评论确认高频痛点，再拆 MVP 替代方案：目标用户、现有 SaaS 不好用点、愿付费场景、可 1 周验证的最小功能。",
+          "opportunity": {
+            "type": "用户吐槽/开发机会",
+            "complaintHits": [
+              "替代"
             ],
             "contextHits": [
               "ai"
             ]
           }
-        },
+        }
+      ]
+    },
+    {
+      "source": "Buzzing Dev.to",
+      "count": 1,
+      "averageScore": 53,
+      "items": [
         {
           "title": "我一年前就提出了这个问题，至今仍无人能回答：“我们实现了代码编写自动化。但谁来理解这个系统？”",
           "url": "https://dev.to/marcosomma/i-ask-this-question-1-year-ago-and-still-no-one-is-able-to-answer-it-we-automated-writing-code-4cgb",
@@ -4809,13 +4976,13 @@
           "publishedAt": "2026-12-17T11:27:40.202Z",
           "rawSignal": 16,
           "id": "9d748d3fe4cc",
-          "score": 54,
+          "score": 53,
           "scoreBreakdown": {
             "signal": 19,
             "relevance": 4,
             "contentFit": 9,
             "business": 12,
-            "recency": 10
+            "recency": 9
           },
           "tags": [
             "用户吐槽",
@@ -4837,116 +5004,6 @@
               "自动化"
             ]
           }
-        }
-      ]
-    },
-    {
-      "source": "Buzzing Show HN",
-      "count": 2,
-      "averageScore": 56,
-      "items": [
-        {
-          "title": "Show HN: 让 AI 真正助力工作（无需编程）的免费入门套件",
-          "url": "https://aiautomationforbeginners.com/",
-          "source": "Buzzing Show HN",
-          "summary": "A free starter kit for getting real use from AI at work (no coding) (aiautomationforbeginners.com) 06:29 ↑ 1 HN Points",
-          "publishedAt": "2026-12-17T22:39:34.815Z",
-          "rawSignal": 13,
-          "id": "d0960ccc2690",
-          "score": 57,
-          "scoreBreakdown": {
-            "signal": 13,
-            "relevance": 16,
-            "contentFit": 14,
-            "business": 4,
-            "recency": 10
-          },
-          "tags": [
-            "ai",
-            "automation",
-            "coding"
-          ],
-          "angles": [
-            "AI 工具/工作流拆解",
-            "AI 编程提效实测",
-            "小红书卡片：痛点-工具-结果"
-          ],
-          "recommendation": "快讯/素材池追踪",
-          "selectionReason": "入选原因：来源 Buzzing Show HN 的信号强度 13/25；AI/工具关键词：ai、automation、coding；热点场景：automation、coding。",
-          "nextAction": "建议：先放入素材池追踪 24-48 小时，观察是否有二次传播、竞品跟进或用户评论痛点。"
-        },
-        {
-          "title": "Show HN: Readwise 的更好开源替代品",
-          "url": "https://heycurio.app/",
-          "source": "Buzzing Show HN",
-          "summary": "A better open-source alternative of Readwise (heycurio.app) 07:00 ↑ 2 HN Points",
-          "publishedAt": "2026-12-17T23:11:41.429Z",
-          "rawSignal": 16,
-          "id": "e03581e4a941",
-          "score": 54,
-          "scoreBreakdown": {
-            "signal": 19,
-            "relevance": 4,
-            "contentFit": 9,
-            "business": 12,
-            "recency": 10
-          },
-          "tags": [
-            "用户吐槽",
-            "开发机会"
-          ],
-          "angles": [
-            "用户吐槽 → 开发机会",
-            "小红书卡片：痛点-工具-结果"
-          ],
-          "recommendation": "用户吐槽/开发机会",
-          "selectionReason": "入选原因：来源 Buzzing Show HN 的信号强度 19/25；用户负反馈：替代。",
-          "nextAction": "建议：把这条负反馈当作开发机会处理，先追原帖评论确认高频痛点，再拆 MVP 替代方案：目标用户、现有 SaaS 不好用点、愿付费场景、可 1 周验证的最小功能。",
-          "opportunity": {
-            "type": "用户吐槽/开发机会",
-            "complaintHits": [
-              "替代"
-            ],
-            "contextHits": [
-              "app"
-            ]
-          }
-        }
-      ]
-    },
-    {
-      "source": "Buzzing HN Front",
-      "count": 1,
-      "averageScore": 55,
-      "items": [
-        {
-          "title": "Show HN: 我们打造了一个机器学习工程师智能体，在 OpenAI 的 MLE-bench 上名列前茅",
-          "url": "https://www.impulselabs.ai/",
-          "source": "Buzzing HN Front",
-          "summary": "We built an ML engineer agent that topped OpenAI's MLE-bench (www.impulselabs.ai) 12-17 ↑ 10 HN Points #Show HN",
-          "publishedAt": "2026-12-17T20:31:41.852Z",
-          "rawSignal": 13,
-          "id": "af7dffea43c9",
-          "score": 55,
-          "scoreBreakdown": {
-            "signal": 13,
-            "relevance": 14,
-            "contentFit": 14,
-            "business": 4,
-            "recency": 10
-          },
-          "tags": [
-            "ai",
-            "agent",
-            "openai"
-          ],
-          "angles": [
-            "AI 工具/工作流拆解",
-            "小红书卡片：痛点-工具-结果"
-          ],
-          "recommendation": "观察名单",
-          "selectionReason": "入选原因：来源 Buzzing HN Front 的信号强度 13/25；AI/工具关键词：ai、agent、openai；热点场景：agent。",
-          "nextAction": "建议：先放入素材池追踪 24-48 小时，观察是否有二次传播、竞品跟进或用户评论痛点。"
         }
       ]
     }
